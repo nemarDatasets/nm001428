@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Inner speech in motor cortex and implications for speech neuroprostheses",
+  "description": "Processed derivative BIDS-iEEG conversion of intracortical Utah-array recordings from four BrainGate2 clinical trial participants with paralysis. The data contain binned spike-band power across 11 tasks involving inner speech, verbal behaviors, and sequence recall, totaling about 27.6 hours in 174 recordings. It supports research on inner speech representation in motor cortex and its implications for speech neuroprostheses.",
+  "methods_description": "Intracortical Utah array recordings (128 or 256 channels) were high-pass filtered at 250 Hz and binned into spike-band power at 10 ms or 20 ms bins. The upstream Dryad .mat files were converted to BrainVision iEEG format with electrode group labels and trial timing/cue events.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Erin Kunz": {},
     "Benyamin Abramovich Krasa": {},
@@ -42,6 +47,29 @@
     "Jaimie Henderson": {},
     "Francis Willett": {}
   },
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "inner speech"
+    },
+    {
+      "term": "motor cortex"
+    },
+    {
+      "term": "speech neuroprosthesis"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "spike-band power"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.gf1vhhn1j",
@@ -69,51 +97,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Inner speech in motor cortex and implications for speech neuroprostheses",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "6.33 GB (349 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
-  ],
-  "description": "A BIDS-iEEG derivative of intracortical recordings from four participants (T12, T15, T16, T17) enrolled in the BrainGate2 clinical trial. It contains binned spike-band power from Utah arrays in motor cortex, recorded across 11 tasks including inner speech, sequence recall, and verbal behaviors. The data support research on inner speech representation and its implications for speech neuroprostheses. The recordings were converted from the original Dryad release into 174 continuous BrainVision recordings with electrode labels and trial event timing.",
-  "methods_description": "Utah array intracortical recordings from four BrainGate2 participants. The upstream Dryad release provides denoised spike-band power (250 Hz high-pass filtered) binned at 10 or 20 ms, plus threshold crossings. Spike-band power was converted to BrainVision iEEG format with electrode and event tables and checked with NeuralReport QC.",
-  "keywords": [
-    {
-      "term": "intracortical recording"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "inner speech"
-    },
-    {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "speech neuroprosthesis"
-    },
-    {
-      "term": "spike-band power"
-    }
   ],
   "source_hash": "d7565df7d80c5fffd08cc77872d5766b8fd121a4583614e68f00919e8d52e3d5"
 }
