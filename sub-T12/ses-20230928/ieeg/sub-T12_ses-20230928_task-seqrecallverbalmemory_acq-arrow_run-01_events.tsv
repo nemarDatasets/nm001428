@@ -1,0 +1,181 @@
+onset	duration	trial_type	go_cue_sec	cue_or_sentence
+0.000000	6.460000	seqrecallverbalmemory	2.440000	↑ → →
+7.980000	6.500000	seqrecallverbalmemory	10.480000	↑ → ↑
+16.000000	6.520000	seqrecallverbalmemory	18.500000	→ → →
+24.040000	6.540000	seqrecallverbalmemory	26.560000	DO_NOTHING
+32.080000	6.540000	seqrecallverbalmemory	34.600000	↑ → ↑
+40.140000	6.520000	seqrecallverbalmemory	42.660000	↑ → ↑
+48.180000	6.500000	seqrecallverbalmemory	50.680000	→ → ↑
+56.200000	6.520000	seqrecallverbalmemory	58.700000	↑ ↑ →
+64.220000	6.520000	seqrecallverbalmemory	66.740000	DO_NOTHING
+72.260000	6.500000	seqrecallverbalmemory	74.760000	↑ ↑ →
+80.280000	6.500000	seqrecallverbalmemory	82.780000	↑ → →
+88.300000	6.520000	seqrecallverbalmemory	90.800000	↑ ↑ →
+96.320000	6.540000	seqrecallverbalmemory	98.840000	→ ↑ →
+104.360000	6.520000	seqrecallverbalmemory	106.880000	DO_NOTHING
+112.400000	6.520000	seqrecallverbalmemory	114.920000	→ ↑ ↑
+120.440000	6.540000	seqrecallverbalmemory	122.960000	↑ ↑ →
+128.480000	6.520000	seqrecallverbalmemory	130.980000	DO_NOTHING
+136.500000	6.520000	seqrecallverbalmemory	139.020000	↑ → →
+144.540000	6.520000	seqrecallverbalmemory	147.040000	→ ↑ →
+152.580000	6.500000	seqrecallverbalmemory	155.080000	→ ↑ ↑
+160.600000	6.520000	seqrecallverbalmemory	163.120000	→ → →
+168.640000	6.540000	seqrecallverbalmemory	171.160000	→ → ↑
+176.680000	6.500000	seqrecallverbalmemory	179.180000	→ ↑ ↑
+184.700000	6.520000	seqrecallverbalmemory	187.200000	↑ ↑ ↑
+192.740000	6.540000	seqrecallverbalmemory	195.260000	→ → ↑
+200.780000	6.500000	seqrecallverbalmemory	203.280000	→ ↑ →
+208.780000	6.500000	seqrecallverbalmemory	211.280000	→ ↑ →
+216.800000	6.500000	seqrecallverbalmemory	219.300000	↑ → →
+224.800000	6.500000	seqrecallverbalmemory	227.300000	DO_NOTHING
+232.800000	6.500000	seqrecallverbalmemory	235.300000	↑ → →
+240.820000	6.520000	seqrecallverbalmemory	243.320000	→ → ↑
+248.860000	6.500000	seqrecallverbalmemory	251.360000	↑ → ↑
+256.860000	6.500000	seqrecallverbalmemory	259.360000	→ → ↑
+264.860000	6.540000	seqrecallverbalmemory	267.380000	→ → →
+272.900000	6.500000	seqrecallverbalmemory	275.400000	→ → →
+280.920000	6.500000	seqrecallverbalmemory	283.420000	→ ↑ ↑
+288.940000	6.500000	seqrecallverbalmemory	291.440000	↑ → ↑
+296.940000	6.500000	seqrecallverbalmemory	299.440000	↑ ↑ →
+304.940000	6.520000	seqrecallverbalmemory	307.440000	↑ ↑ ↑
+312.980000	6.500000	seqrecallverbalmemory	315.480000	↑ ↑ ↑
+320.980000	6.500000	seqrecallverbalmemory	323.480000	↑ ↑ ↑
+329.000000	6.500000	seqrecallverbalmemory	331.500000	↑ ↑ ↑
+337.000000	6.520000	seqrecallverbalmemory	339.520000	→ ↑ ↑
+345.020000	6.500000	seqrecallverbalmemory	347.520000	→ ↑ →
+353.040000	6.500000	seqrecallverbalmemory	355.540000	→ → →
+361.060000	6.440000	seqrecallverbalmemory	363.500000	↑ ↑ →
+369.020000	6.520000	seqrecallverbalmemory	371.540000	→ → →
+377.060000	6.540000	seqrecallverbalmemory	379.580000	→ ↑ ↑
+385.100000	6.500000	seqrecallverbalmemory	387.600000	↑ ↑ ↑
+393.120000	6.520000	seqrecallverbalmemory	395.620000	→ ↑ ↑
+401.160000	6.500000	seqrecallverbalmemory	403.660000	↑ → →
+409.180000	6.520000	seqrecallverbalmemory	411.700000	→ ↑ ↑
+417.200000	6.500000	seqrecallverbalmemory	419.700000	→ → →
+425.220000	6.500000	seqrecallverbalmemory	427.720000	DO_NOTHING
+433.240000	6.500000	seqrecallverbalmemory	435.740000	↑ → →
+441.240000	6.520000	seqrecallverbalmemory	443.740000	→ → ↑
+449.280000	6.520000	seqrecallverbalmemory	451.780000	↑ ↑ →
+457.300000	6.500000	seqrecallverbalmemory	459.800000	→ → ↑
+465.300000	6.500000	seqrecallverbalmemory	467.800000	→ ↑ ↑
+473.320000	6.540000	seqrecallverbalmemory	475.840000	→ ↑ ↑
+481.360000	6.500000	seqrecallverbalmemory	483.860000	→ → ↑
+489.380000	6.520000	seqrecallverbalmemory	491.880000	↑ → →
+497.400000	6.500000	seqrecallverbalmemory	499.900000	↑ → ↑
+505.420000	6.500000	seqrecallverbalmemory	507.920000	DO_NOTHING
+513.420000	6.500000	seqrecallverbalmemory	515.920000	→ → →
+521.440000	6.500000	seqrecallverbalmemory	523.940000	DO_NOTHING
+529.440000	6.520000	seqrecallverbalmemory	531.960000	↑ → ↑
+537.460000	6.520000	seqrecallverbalmemory	539.960000	→ ↑ →
+545.480000	6.500000	seqrecallverbalmemory	547.980000	→ → →
+553.500000	6.500000	seqrecallverbalmemory	556.000000	↑ ↑ ↑
+561.500000	6.500000	seqrecallverbalmemory	564.000000	→ ↑ →
+569.500000	6.520000	seqrecallverbalmemory	572.020000	DO_NOTHING
+577.520000	6.500000	seqrecallverbalmemory	580.020000	→ → ↑
+585.520000	6.540000	seqrecallverbalmemory	588.040000	→ → ↑
+593.560000	6.520000	seqrecallverbalmemory	596.080000	↑ → ↑
+601.600000	6.500000	seqrecallverbalmemory	604.100000	↑ → ↑
+609.600000	6.500000	seqrecallverbalmemory	612.100000	→ ↑ →
+617.600000	6.500000	seqrecallverbalmemory	620.100000	↑ ↑ →
+625.620000	6.500000	seqrecallverbalmemory	628.120000	↑ ↑ →
+633.620000	6.520000	seqrecallverbalmemory	636.140000	↑ → →
+641.640000	6.520000	seqrecallverbalmemory	644.140000	↑ ↑ ↑
+649.660000	6.520000	seqrecallverbalmemory	652.160000	↑ ↑ ↑
+657.680000	6.520000	seqrecallverbalmemory	660.180000	↑ ↑ →
+665.700000	6.520000	seqrecallverbalmemory	668.200000	↑ → ↑
+673.720000	6.520000	seqrecallverbalmemory	676.220000	DO_NOTHING
+681.740000	6.500000	seqrecallverbalmemory	684.240000	→ ↑ →
+689.760000	6.520000	seqrecallverbalmemory	692.260000	→ ↑ →
+697.780000	6.500000	seqrecallverbalmemory	700.280000	↑ ↑ ↑
+705.800000	6.500000	seqrecallverbalmemory	708.300000	↑ → →
+713.800000	6.500000	seqrecallverbalmemory	716.300000	→ → →
+721.840000	6.460000	seqrecallverbalmemory	724.300000	→ → ↑
+729.800000	6.520000	seqrecallverbalmemory	732.320000	↑ → →
+737.840000	6.500000	seqrecallverbalmemory	740.340000	→ ↑ ↑
+745.860000	6.520000	seqrecallverbalmemory	748.380000	↑ → ↑
+753.900000	6.520000	seqrecallverbalmemory	756.400000	→ → →
+761.940000	6.540000	seqrecallverbalmemory	764.460000	→ ↑ →
+770.000000	6.500000	seqrecallverbalmemory	772.500000	→ → →
+778.000000	6.520000	seqrecallverbalmemory	780.500000	↑ ↑ →
+786.020000	6.520000	seqrecallverbalmemory	788.520000	→ ↑ ↑
+794.040000	6.540000	seqrecallverbalmemory	796.560000	→ → →
+802.100000	6.500000	seqrecallverbalmemory	804.600000	↑ ↑ →
+810.100000	6.500000	seqrecallverbalmemory	812.600000	→ ↑ ↑
+818.120000	6.540000	seqrecallverbalmemory	820.640000	DO_NOTHING
+826.180000	6.500000	seqrecallverbalmemory	828.680000	→ → ↑
+834.200000	6.500000	seqrecallverbalmemory	836.700000	↑ ↑ ↑
+842.200000	6.500000	seqrecallverbalmemory	844.700000	↑ ↑ →
+850.220000	6.500000	seqrecallverbalmemory	852.720000	→ → →
+858.240000	6.500000	seqrecallverbalmemory	860.740000	→ → ↑
+866.240000	6.520000	seqrecallverbalmemory	868.740000	DO_NOTHING
+874.280000	6.500000	seqrecallverbalmemory	876.780000	→ ↑ ↑
+882.300000	6.500000	seqrecallverbalmemory	884.800000	→ ↑ →
+890.320000	6.500000	seqrecallverbalmemory	892.820000	→ ↑ →
+898.340000	6.500000	seqrecallverbalmemory	900.840000	↑ ↑ ↑
+906.360000	6.520000	seqrecallverbalmemory	908.860000	DO_NOTHING
+914.380000	6.520000	seqrecallverbalmemory	916.900000	↑ ↑ ↑
+922.400000	6.540000	seqrecallverbalmemory	924.920000	DO_NOTHING
+930.440000	6.520000	seqrecallverbalmemory	932.940000	↑ → →
+938.480000	6.520000	seqrecallverbalmemory	941.000000	↑ → ↑
+946.520000	6.520000	seqrecallverbalmemory	949.040000	↑ ↑ →
+954.540000	6.520000	seqrecallverbalmemory	957.060000	→ → ↑
+962.580000	6.500000	seqrecallverbalmemory	965.080000	→ → ↑
+970.600000	6.500000	seqrecallverbalmemory	973.100000	↑ → →
+978.600000	6.520000	seqrecallverbalmemory	981.120000	→ → →
+986.640000	6.520000	seqrecallverbalmemory	989.160000	↑ → →
+994.680000	6.500000	seqrecallverbalmemory	997.180000	→ ↑ →
+1002.700000	6.500000	seqrecallverbalmemory	1005.200000	→ ↑ →
+1010.720000	6.520000	seqrecallverbalmemory	1013.240000	↑ → ↑
+1018.760000	6.520000	seqrecallverbalmemory	1021.260000	↑ → ↑
+1026.780000	6.520000	seqrecallverbalmemory	1029.300000	↑ ↑ ↑
+1034.800000	6.520000	seqrecallverbalmemory	1037.320000	↑ ↑ ↑
+1042.820000	6.520000	seqrecallverbalmemory	1045.340000	→ ↑ ↑
+1050.840000	6.520000	seqrecallverbalmemory	1053.340000	↑ ↑ →
+1058.880000	6.520000	seqrecallverbalmemory	1061.380000	DO_NOTHING
+1066.900000	6.500000	seqrecallverbalmemory	1069.400000	↑ → →
+1074.920000	6.500000	seqrecallverbalmemory	1077.420000	↑ → ↑
+1082.940000	6.440000	seqrecallverbalmemory	1085.380000	↑ ↑ ↑
+1090.900000	6.540000	seqrecallverbalmemory	1093.420000	→ → →
+1098.960000	6.520000	seqrecallverbalmemory	1101.480000	DO_NOTHING
+1107.000000	6.500000	seqrecallverbalmemory	1109.500000	↑ → →
+1115.020000	6.520000	seqrecallverbalmemory	1117.520000	→ → →
+1123.060000	6.520000	seqrecallverbalmemory	1125.580000	↑ ↑ →
+1131.080000	6.520000	seqrecallverbalmemory	1133.600000	↑ ↑ ↑
+1139.120000	6.520000	seqrecallverbalmemory	1141.620000	→ ↑ →
+1147.160000	6.520000	seqrecallverbalmemory	1149.680000	→ → ↑
+1155.180000	6.540000	seqrecallverbalmemory	1157.700000	→ ↑ ↑
+1163.240000	6.500000	seqrecallverbalmemory	1165.740000	→ ↑ ↑
+1171.240000	6.540000	seqrecallverbalmemory	1173.760000	↑ ↑ ↑
+1179.280000	6.520000	seqrecallverbalmemory	1181.780000	↑ → ↑
+1187.320000	6.520000	seqrecallverbalmemory	1189.840000	↑ → ↑
+1195.360000	6.520000	seqrecallverbalmemory	1197.880000	→ ↑ →
+1203.380000	6.520000	seqrecallverbalmemory	1205.900000	→ ↑ ↑
+1211.400000	6.540000	seqrecallverbalmemory	1213.920000	↑ → →
+1219.460000	6.520000	seqrecallverbalmemory	1221.960000	→ → ↑
+1227.480000	6.500000	seqrecallverbalmemory	1229.980000	→ ↑ →
+1235.480000	6.520000	seqrecallverbalmemory	1238.000000	↑ → ↑
+1243.520000	6.500000	seqrecallverbalmemory	1246.020000	→ → ↑
+1251.540000	6.500000	seqrecallverbalmemory	1254.040000	↑ ↑ →
+1259.560000	6.500000	seqrecallverbalmemory	1262.060000	↑ ↑ →
+1267.580000	6.500000	seqrecallverbalmemory	1270.080000	↑ ↑ ↑
+1275.580000	6.520000	seqrecallverbalmemory	1278.080000	→ ↑ →
+1283.620000	6.500000	seqrecallverbalmemory	1286.120000	→ → →
+1291.640000	6.520000	seqrecallverbalmemory	1294.140000	↑ → →
+1299.680000	6.500000	seqrecallverbalmemory	1302.180000	DO_NOTHING
+1307.680000	6.500000	seqrecallverbalmemory	1310.180000	↑ → →
+1315.700000	6.520000	seqrecallverbalmemory	1318.200000	→ → ↑
+1323.740000	6.500000	seqrecallverbalmemory	1326.240000	↑ ↑ →
+1331.760000	6.520000	seqrecallverbalmemory	1334.280000	↑ ↑ →
+1339.780000	6.520000	seqrecallverbalmemory	1342.280000	→ ↑ ↑
+1347.820000	6.520000	seqrecallverbalmemory	1350.320000	→ → →
+1355.840000	6.520000	seqrecallverbalmemory	1358.360000	→ → →
+1363.880000	6.520000	seqrecallverbalmemory	1366.380000	DO_NOTHING
+1371.920000	6.500000	seqrecallverbalmemory	1374.420000	DO_NOTHING
+1379.940000	6.500000	seqrecallverbalmemory	1382.440000	↑ → ↑
+1387.960000	6.520000	seqrecallverbalmemory	1390.480000	→ ↑ ↑
+1395.980000	6.520000	seqrecallverbalmemory	1398.480000	↑ ↑ ↑
+1404.020000	6.520000	seqrecallverbalmemory	1406.520000	→ ↑ →
+1412.060000	6.520000	seqrecallverbalmemory	1414.580000	↑ → ↑
+1420.080000	6.540000	seqrecallverbalmemory	1422.600000	↑ → →
+1428.120000	6.500000	seqrecallverbalmemory	1430.620000	→ → ↑
+1436.140000	6.520000	seqrecallverbalmemory	1438.640000	DO_NOTHING

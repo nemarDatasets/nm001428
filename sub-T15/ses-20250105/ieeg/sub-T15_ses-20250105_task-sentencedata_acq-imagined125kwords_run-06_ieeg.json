@@ -1,0 +1,23 @@
+{
+  "TaskName": "sentencedata",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeBandPower": {
+      "PassbandHz": [
+        250,
+        5000
+      ],
+      "BinSizeMs": 10,
+      "Note": "Binned spike-band power after 250 Hz high-pass filtering and linear regression referencing per Dryad release"
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 785.29,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 256,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

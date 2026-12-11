@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Initial BIDS-iEEG derivative conversion of all 69 neural .mat files (174 continuous block recordings, 27.6143 h) from Dryad doi:10.5061/dryad.gf1vhhn1j (v2).

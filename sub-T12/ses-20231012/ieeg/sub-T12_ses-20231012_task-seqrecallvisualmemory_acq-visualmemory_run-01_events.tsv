@@ -1,0 +1,181 @@
+onset	duration	trial_type	go_cue_sec	cue_or_sentence
+0.000000	6.460000	seqrecallvisualmemory	2.440000	↑ ↑ →
+7.980000	6.520000	seqrecallvisualmemory	10.480000	→ → →
+16.020000	6.540000	seqrecallvisualmemory	18.540000	→ ↑ ↑
+24.080000	6.500000	seqrecallvisualmemory	26.580000	↑ ↑ ↑
+32.080000	6.540000	seqrecallvisualmemory	34.600000	→ ↑ ↑
+40.140000	6.540000	seqrecallvisualmemory	42.660000	↑ → →
+48.180000	6.520000	seqrecallvisualmemory	50.680000	→ ↑ ↑
+56.200000	6.520000	seqrecallvisualmemory	58.700000	→ → →
+64.240000	6.520000	seqrecallvisualmemory	66.760000	DO_NOTHING
+72.280000	6.500000	seqrecallvisualmemory	74.780000	↑ → →
+80.280000	6.540000	seqrecallvisualmemory	82.800000	→ → ↑
+88.340000	6.540000	seqrecallvisualmemory	90.860000	↑ ↑ →
+96.380000	6.500000	seqrecallvisualmemory	98.880000	→ → ↑
+104.380000	6.540000	seqrecallvisualmemory	106.900000	→ ↑ ↑
+112.440000	6.520000	seqrecallvisualmemory	114.940000	→ ↑ ↑
+120.460000	6.520000	seqrecallvisualmemory	122.960000	→ → ↑
+128.480000	6.540000	seqrecallvisualmemory	131.000000	↑ → →
+136.540000	6.500000	seqrecallvisualmemory	139.040000	↑ → ↑
+144.560000	6.520000	seqrecallvisualmemory	147.060000	DO_NOTHING
+152.580000	6.540000	seqrecallvisualmemory	155.100000	→ → →
+160.620000	6.520000	seqrecallvisualmemory	163.140000	DO_NOTHING
+168.660000	6.520000	seqrecallvisualmemory	171.180000	↑ → ↑
+176.680000	6.520000	seqrecallvisualmemory	179.200000	→ ↑ →
+184.700000	6.520000	seqrecallvisualmemory	187.220000	→ → →
+192.740000	6.500000	seqrecallvisualmemory	195.240000	↑ ↑ ↑
+200.760000	6.520000	seqrecallvisualmemory	203.280000	→ ↑ →
+208.780000	6.520000	seqrecallvisualmemory	211.300000	DO_NOTHING
+216.820000	6.520000	seqrecallvisualmemory	219.320000	→ → ↑
+224.860000	6.500000	seqrecallvisualmemory	227.360000	→ → ↑
+232.860000	6.520000	seqrecallvisualmemory	235.360000	↑ → ↑
+240.880000	6.520000	seqrecallvisualmemory	243.380000	↑ → ↑
+248.920000	6.520000	seqrecallvisualmemory	251.440000	→ ↑ →
+256.960000	6.520000	seqrecallvisualmemory	259.480000	↑ ↑ →
+264.980000	6.500000	seqrecallvisualmemory	267.500000	↑ ↑ →
+273.000000	6.520000	seqrecallvisualmemory	275.500000	↑ → →
+281.020000	6.520000	seqrecallvisualmemory	283.520000	↑ ↑ ↑
+289.040000	6.540000	seqrecallvisualmemory	291.560000	↑ ↑ ↑
+297.080000	6.520000	seqrecallvisualmemory	299.600000	↑ ↑ →
+305.100000	6.520000	seqrecallvisualmemory	307.600000	↑ → ↑
+313.140000	6.520000	seqrecallvisualmemory	315.640000	DO_NOTHING
+321.180000	6.520000	seqrecallvisualmemory	323.680000	→ ↑ →
+329.220000	6.520000	seqrecallvisualmemory	331.740000	→ ↑ →
+337.260000	6.520000	seqrecallvisualmemory	339.780000	↑ ↑ ↑
+345.300000	6.500000	seqrecallvisualmemory	347.800000	↑ → →
+353.300000	6.540000	seqrecallvisualmemory	355.820000	→ → →
+361.380000	6.440000	seqrecallvisualmemory	363.800000	→ → ↑
+369.340000	6.520000	seqrecallvisualmemory	371.860000	↑ → →
+377.380000	6.520000	seqrecallvisualmemory	379.900000	→ ↑ ↑
+385.400000	6.540000	seqrecallvisualmemory	387.920000	↑ → ↑
+393.440000	6.540000	seqrecallvisualmemory	395.960000	→ → →
+401.500000	6.520000	seqrecallvisualmemory	404.000000	→ ↑ →
+409.540000	6.540000	seqrecallvisualmemory	412.060000	→ → →
+417.580000	6.520000	seqrecallvisualmemory	420.100000	↑ ↑ →
+425.600000	6.520000	seqrecallvisualmemory	428.100000	→ ↑ ↑
+433.640000	6.520000	seqrecallvisualmemory	436.140000	→ → →
+441.680000	6.520000	seqrecallvisualmemory	444.200000	↑ ↑ →
+449.720000	6.520000	seqrecallvisualmemory	452.220000	→ ↑ ↑
+457.760000	6.520000	seqrecallvisualmemory	460.260000	DO_NOTHING
+465.780000	6.520000	seqrecallvisualmemory	468.300000	→ → ↑
+473.820000	6.520000	seqrecallvisualmemory	476.320000	↑ ↑ ↑
+481.840000	6.520000	seqrecallvisualmemory	484.360000	↑ ↑ →
+489.880000	6.520000	seqrecallvisualmemory	492.400000	→ → →
+497.900000	6.520000	seqrecallvisualmemory	500.400000	→ → ↑
+505.940000	6.520000	seqrecallvisualmemory	508.460000	DO_NOTHING
+513.980000	6.520000	seqrecallvisualmemory	516.480000	→ ↑ ↑
+522.000000	6.520000	seqrecallvisualmemory	524.500000	→ ↑ →
+530.040000	6.520000	seqrecallvisualmemory	532.540000	→ ↑ →
+538.080000	6.520000	seqrecallvisualmemory	540.580000	↑ ↑ ↑
+546.100000	6.540000	seqrecallvisualmemory	548.620000	DO_NOTHING
+554.160000	6.500000	seqrecallvisualmemory	556.660000	↑ ↑ ↑
+562.180000	6.500000	seqrecallvisualmemory	564.680000	DO_NOTHING
+570.200000	6.500000	seqrecallvisualmemory	572.700000	↑ → →
+578.200000	6.500000	seqrecallvisualmemory	580.700000	↑ → ↑
+586.220000	6.520000	seqrecallvisualmemory	588.740000	↑ ↑ →
+594.260000	6.500000	seqrecallvisualmemory	596.760000	→ → ↑
+602.280000	6.520000	seqrecallvisualmemory	604.780000	→ → ↑
+610.300000	6.500000	seqrecallvisualmemory	612.800000	↑ → →
+618.320000	6.520000	seqrecallvisualmemory	620.840000	→ → →
+626.360000	6.520000	seqrecallvisualmemory	628.860000	↑ → →
+634.400000	6.500000	seqrecallvisualmemory	636.900000	→ ↑ →
+642.420000	6.500000	seqrecallvisualmemory	644.920000	→ ↑ →
+650.440000	6.540000	seqrecallvisualmemory	652.960000	↑ → ↑
+658.480000	6.520000	seqrecallvisualmemory	661.000000	↑ → ↑
+666.500000	6.540000	seqrecallvisualmemory	669.020000	↑ ↑ ↑
+674.560000	6.540000	seqrecallvisualmemory	677.080000	↑ ↑ ↑
+682.600000	6.500000	seqrecallvisualmemory	685.100000	→ ↑ ↑
+690.620000	6.540000	seqrecallvisualmemory	693.140000	↑ ↑ →
+698.680000	6.520000	seqrecallvisualmemory	701.200000	DO_NOTHING
+706.720000	6.520000	seqrecallvisualmemory	709.220000	↑ → →
+714.740000	6.500000	seqrecallvisualmemory	717.240000	↑ → ↑
+722.760000	6.440000	seqrecallvisualmemory	725.180000	↑ ↑ ↑
+730.720000	6.540000	seqrecallvisualmemory	733.240000	→ → →
+738.780000	6.520000	seqrecallvisualmemory	741.280000	DO_NOTHING
+746.800000	6.520000	seqrecallvisualmemory	749.320000	↑ → →
+754.840000	6.520000	seqrecallvisualmemory	757.360000	→ → →
+762.880000	6.540000	seqrecallvisualmemory	765.400000	↑ ↑ →
+770.940000	6.500000	seqrecallvisualmemory	773.440000	↑ ↑ ↑
+778.960000	6.500000	seqrecallvisualmemory	781.460000	→ ↑ →
+786.980000	6.500000	seqrecallvisualmemory	789.480000	→ → ↑
+794.980000	6.520000	seqrecallvisualmemory	797.480000	→ ↑ ↑
+803.020000	6.520000	seqrecallvisualmemory	805.520000	→ ↑ ↑
+811.040000	6.520000	seqrecallvisualmemory	813.560000	↑ ↑ ↑
+819.080000	6.520000	seqrecallvisualmemory	821.580000	↑ → ↑
+827.120000	6.520000	seqrecallvisualmemory	829.620000	↑ → ↑
+835.160000	6.500000	seqrecallvisualmemory	837.660000	→ ↑ →
+843.180000	6.500000	seqrecallvisualmemory	845.680000	→ ↑ ↑
+851.200000	6.520000	seqrecallvisualmemory	853.700000	↑ → →
+859.220000	6.540000	seqrecallvisualmemory	861.740000	→ → ↑
+867.280000	6.500000	seqrecallvisualmemory	869.780000	→ ↑ →
+875.280000	6.520000	seqrecallvisualmemory	877.800000	↑ → ↑
+883.300000	6.540000	seqrecallvisualmemory	885.820000	→ → ↑
+891.340000	6.520000	seqrecallvisualmemory	893.840000	↑ ↑ →
+899.360000	6.520000	seqrecallvisualmemory	901.860000	↑ ↑ →
+907.360000	6.540000	seqrecallvisualmemory	909.880000	↑ ↑ ↑
+915.400000	6.520000	seqrecallvisualmemory	917.920000	→ ↑ →
+923.440000	6.520000	seqrecallvisualmemory	925.940000	→ → →
+931.460000	6.520000	seqrecallvisualmemory	933.980000	↑ → →
+939.500000	6.520000	seqrecallvisualmemory	942.000000	DO_NOTHING
+947.540000	6.500000	seqrecallvisualmemory	950.040000	↑ → →
+955.560000	6.500000	seqrecallvisualmemory	958.060000	→ → ↑
+963.580000	6.520000	seqrecallvisualmemory	966.080000	↑ ↑ →
+971.600000	6.540000	seqrecallvisualmemory	974.120000	↑ ↑ →
+979.660000	6.520000	seqrecallvisualmemory	982.160000	→ ↑ ↑
+987.680000	6.500000	seqrecallvisualmemory	990.180000	→ → →
+995.700000	6.520000	seqrecallvisualmemory	998.200000	→ → →
+1003.740000	6.520000	seqrecallvisualmemory	1006.260000	DO_NOTHING
+1011.780000	6.540000	seqrecallvisualmemory	1014.300000	DO_NOTHING
+1019.820000	6.540000	seqrecallvisualmemory	1022.340000	↑ → ↑
+1027.860000	6.520000	seqrecallvisualmemory	1030.360000	→ ↑ ↑
+1035.900000	6.540000	seqrecallvisualmemory	1038.420000	↑ ↑ ↑
+1043.960000	6.520000	seqrecallvisualmemory	1046.460000	→ ↑ →
+1052.000000	6.540000	seqrecallvisualmemory	1054.520000	↑ → ↑
+1060.060000	6.520000	seqrecallvisualmemory	1062.560000	↑ → →
+1068.100000	6.520000	seqrecallvisualmemory	1070.620000	→ → ↑
+1076.140000	6.540000	seqrecallvisualmemory	1078.660000	DO_NOTHING
+1084.200000	6.440000	seqrecallvisualmemory	1086.640000	↑ → →
+1092.160000	6.520000	seqrecallvisualmemory	1094.660000	↑ ↑ →
+1100.200000	6.540000	seqrecallvisualmemory	1102.720000	↑ → ↑
+1108.240000	6.540000	seqrecallvisualmemory	1110.760000	↑ ↑ ↑
+1116.280000	6.540000	seqrecallvisualmemory	1118.800000	→ ↑ ↑
+1124.340000	6.520000	seqrecallvisualmemory	1126.840000	↑ ↑ ↑
+1132.380000	6.540000	seqrecallvisualmemory	1134.900000	↑ → →
+1140.420000	6.540000	seqrecallvisualmemory	1142.940000	DO_NOTHING
+1148.460000	6.540000	seqrecallvisualmemory	1150.980000	→ ↑ →
+1156.520000	6.520000	seqrecallvisualmemory	1159.040000	→ ↑ →
+1164.560000	6.520000	seqrecallvisualmemory	1167.060000	→ → ↑
+1172.600000	6.540000	seqrecallvisualmemory	1175.120000	DO_NOTHING
+1180.640000	6.540000	seqrecallvisualmemory	1183.160000	DO_NOTHING
+1188.700000	6.540000	seqrecallvisualmemory	1191.220000	→ ↑ →
+1196.740000	6.540000	seqrecallvisualmemory	1199.260000	DO_NOTHING
+1204.800000	6.520000	seqrecallvisualmemory	1207.300000	→ → →
+1212.840000	6.520000	seqrecallvisualmemory	1215.340000	→ ↑ ↑
+1220.880000	6.520000	seqrecallvisualmemory	1223.380000	→ ↑ →
+1228.920000	6.520000	seqrecallvisualmemory	1231.440000	→ → →
+1236.960000	6.520000	seqrecallvisualmemory	1239.480000	→ → →
+1245.000000	6.540000	seqrecallvisualmemory	1247.520000	↑ ↑ ↑
+1253.040000	6.540000	seqrecallvisualmemory	1255.560000	→ → →
+1261.100000	6.520000	seqrecallvisualmemory	1263.600000	↑ → ↑
+1269.120000	6.520000	seqrecallvisualmemory	1271.640000	→ → →
+1277.160000	6.540000	seqrecallvisualmemory	1279.680000	↑ → ↑
+1285.220000	6.520000	seqrecallvisualmemory	1287.720000	→ ↑ →
+1293.240000	6.540000	seqrecallvisualmemory	1295.760000	DO_NOTHING
+1301.300000	6.540000	seqrecallvisualmemory	1303.820000	↑ → →
+1309.340000	6.540000	seqrecallvisualmemory	1311.860000	↑ → ↑
+1317.400000	6.520000	seqrecallvisualmemory	1319.900000	↑ ↑ →
+1325.440000	6.500000	seqrecallvisualmemory	1327.940000	→ → ↑
+1333.460000	6.540000	seqrecallvisualmemory	1335.980000	↑ ↑ →
+1341.520000	6.520000	seqrecallvisualmemory	1344.040000	↑ ↑ →
+1349.560000	6.520000	seqrecallvisualmemory	1352.060000	→ ↑ ↑
+1357.600000	6.540000	seqrecallvisualmemory	1360.120000	↑ → →
+1365.640000	6.540000	seqrecallvisualmemory	1368.160000	→ ↑ ↑
+1373.700000	6.540000	seqrecallvisualmemory	1376.220000	↑ ↑ ↑
+1381.740000	6.540000	seqrecallvisualmemory	1384.260000	↑ → →
+1389.780000	6.520000	seqrecallvisualmemory	1392.280000	→ → ↑
+1397.820000	6.520000	seqrecallvisualmemory	1400.340000	→ → ↑
+1405.840000	6.520000	seqrecallvisualmemory	1408.360000	↑ ↑ →
+1413.880000	6.540000	seqrecallvisualmemory	1416.400000	→ ↑ ↑
+1421.940000	6.520000	seqrecallvisualmemory	1424.440000	→ → ↑
+1429.980000	6.540000	seqrecallvisualmemory	1432.500000	↑ ↑ ↑
+1438.040000	6.520000	seqrecallvisualmemory	1440.540000	↑ → ↑

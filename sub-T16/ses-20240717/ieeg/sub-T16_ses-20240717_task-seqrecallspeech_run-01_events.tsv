@@ -1,0 +1,61 @@
+onset	duration	trial_type	go_cue_sec	cue_or_sentence
+0.000000	4.020000	seqrecallspeech	1.000000	"""RIGHT"""
+2.500000	5.020000	seqrecallspeech	4.500000	"""RIGHT"""
+6.000000	5.020000	seqrecallspeech	8.000000	Do Nothing
+9.500000	5.020000	seqrecallspeech	11.500000	"""UP"""
+13.000000	5.020000	seqrecallspeech	15.000000	"""UP"""
+16.500000	5.020000	seqrecallspeech	18.500000	Do Nothing
+20.000000	5.020000	seqrecallspeech	22.000000	Do Nothing
+23.500000	5.020000	seqrecallspeech	25.500000	Do Nothing
+27.020000	5.020000	seqrecallspeech	29.020000	"""UP"""
+30.520000	5.020000	seqrecallspeech	32.520000	"""RIGHT"""
+34.020000	5.020000	seqrecallspeech	36.020000	"""UP"""
+37.520000	5.020000	seqrecallspeech	39.520000	"""RIGHT"""
+41.020000	5.020000	seqrecallspeech	43.020000	Do Nothing
+44.520000	5.020000	seqrecallspeech	46.520000	"""RIGHT"""
+48.020000	5.020000	seqrecallspeech	50.020000	"""RIGHT"""
+51.520000	5.020000	seqrecallspeech	53.520000	"""RIGHT"""
+55.020000	5.020000	seqrecallspeech	57.020000	"""UP"""
+58.520000	5.020000	seqrecallspeech	60.520000	Do Nothing
+62.020000	5.020000	seqrecallspeech	64.020000	"""UP"""
+65.520000	5.020000	seqrecallspeech	67.520000	Do Nothing
+69.020000	5.020000	seqrecallspeech	71.020000	"""RIGHT"""
+72.520000	5.020000	seqrecallspeech	74.520000	Do Nothing
+76.020000	5.020000	seqrecallspeech	78.020000	"""RIGHT"""
+79.520000	5.020000	seqrecallspeech	81.520000	Do Nothing
+83.020000	5.020000	seqrecallspeech	85.020000	"""UP"""
+86.540000	5.020000	seqrecallspeech	88.540000	Do Nothing
+90.040000	5.020000	seqrecallspeech	92.040000	"""UP"""
+93.540000	5.020000	seqrecallspeech	95.540000	"""UP"""
+97.040000	5.020000	seqrecallspeech	99.040000	"""UP"""
+100.540000	5.020000	seqrecallspeech	102.540000	Do Nothing
+104.040000	5.020000	seqrecallspeech	106.040000	"""RIGHT"""
+107.540000	5.020000	seqrecallspeech	109.540000	"""RIGHT"""
+111.040000	5.020000	seqrecallspeech	113.040000	"""UP"""
+114.540000	5.020000	seqrecallspeech	116.540000	Do Nothing
+118.040000	5.020000	seqrecallspeech	120.040000	"""RIGHT"""
+121.540000	5.020000	seqrecallspeech	123.540000	"""RIGHT"""
+125.040000	5.020000	seqrecallspeech	127.040000	Do Nothing
+128.540000	5.020000	seqrecallspeech	130.540000	"""UP"""
+132.040000	5.020000	seqrecallspeech	134.040000	"""RIGHT"""
+135.540000	5.020000	seqrecallspeech	137.540000	"""RIGHT"""
+139.040000	5.020000	seqrecallspeech	141.040000	"""UP"""
+142.560000	5.020000	seqrecallspeech	144.560000	"""RIGHT"""
+146.060000	5.020000	seqrecallspeech	148.060000	"""UP"""
+149.560000	5.020000	seqrecallspeech	151.560000	Do Nothing
+153.060000	5.020000	seqrecallspeech	155.060000	Do Nothing
+156.560000	5.020000	seqrecallspeech	158.560000	"""UP"""
+160.060000	5.020000	seqrecallspeech	162.060000	Do Nothing
+163.560000	5.020000	seqrecallspeech	165.560000	"""RIGHT"""
+167.060000	5.020000	seqrecallspeech	169.060000	Do Nothing
+170.560000	5.020000	seqrecallspeech	172.560000	"""RIGHT"""
+174.060000	5.020000	seqrecallspeech	176.060000	Do Nothing
+177.560000	5.020000	seqrecallspeech	179.560000	"""RIGHT"""
+181.060000	5.020000	seqrecallspeech	183.060000	Do Nothing
+184.560000	5.020000	seqrecallspeech	186.560000	"""UP"""
+188.060000	5.020000	seqrecallspeech	190.060000	"""UP"""
+191.560000	5.020000	seqrecallspeech	193.560000	"""RIGHT"""
+195.060000	5.020000	seqrecallspeech	197.060000	"""UP"""
+198.560000	5.020000	seqrecallspeech	200.560000	"""UP"""
+202.080000	5.020000	seqrecallspeech	204.080000	Do Nothing
+205.580000	3.980000	seqrecallspeech	207.580000	"""UP"""
