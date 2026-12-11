@@ -1,0 +1,58 @@
+{
+  "Name": "Inner speech in motor cortex and implications for speech neuroprostheses",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Erin Kunz",
+    "Benyamin Abramovich Krasa",
+    "Foram Kamdar",
+    "Donald Avansino",
+    "Nick Hahn",
+    "Seonghyun Yoon",
+    "Akansha Singh",
+    "Samuel Nason-Tomaszewski",
+    "Nicholas Card",
+    "Justin Jude",
+    "Brandon Jacques",
+    "Payton Bechefsky",
+    "Carrina Iacobacci",
+    "Leigh Hochberg",
+    "Daniel Rubin",
+    "Ziv Williams",
+    "David Brandman",
+    "Sergey Stavisky",
+    "Nicholas AuYong",
+    "Chethan Pandarinath",
+    "Shaul Druckmann",
+    "Jaimie Henderson",
+    "Francis Willett"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream Dryad Preprocessing",
+      "Description": "250 Hz high-pass filtering and binned spike-band power / threshold-crossing extraction"
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "BIDS-iEEG BrainVision conversion and NeuralReport QC"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.gf1vhhn1j",
+      "DOI": "10.5061/dryad.gf1vhhn1j",
+      "Version": "2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.gf1vhhn1j",
+    "https://doi.org/10.1016/j.cell.2025.06.015",
+    "https://doi.org/10.1101/2024.10.04.616375"
+  ],
+  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "Data from four participants, referred to as T12, T15, T16, and T17, are reported in this study, all of whom gave informed consent and were enrolled in the BrainGate2 Neural Interface System pilot clinical trial (ClinicalTrials.gov Identifier: NCT00912041, registered June 3, 2009). Approval for this pilot clinical trial was granted under an Investigational Device Exemption (IDE) by the US Food and Drug Administration (Investigational Device Exemption #G090003), as well as the Institutional Review Boards of Stanford University (protocol #52060), University of California Davis, Emory University (protocol #STUDY00003070), and VA Providence Healthcare System (IRB-2011-009)."
+  ]
+}

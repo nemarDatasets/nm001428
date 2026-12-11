@@ -1,0 +1,834 @@
+onset	duration	trial_type	go_cue_sec	cue_or_sentence
+0.000000	16.140000	seqrecalluninstructed3el	12.140000	→ ↓ →
+17.680000	6.520000	seqrecalluninstructed3el	20.200000	↓ ←
+25.720000	6.520000	seqrecalluninstructed3el	28.240000	↖ ↙
+33.780000	6.520000	seqrecalluninstructed3el	36.300000	← ↑ ←
+41.820000	6.520000	seqrecalluninstructed3el	44.340000	↘ ↗ ↘
+49.880000	6.520000	seqrecalluninstructed3el	52.400000	← ↑ →
+57.940000	6.540000	seqrecalluninstructed3el	60.460000	↖ ↗
+66.000000	6.500000	seqrecalluninstructed3el	68.500000	↗ ↘ ↙
+74.040000	6.520000	seqrecalluninstructed3el	76.560000	↙ ↘ ↗
+82.080000	6.520000	seqrecalluninstructed3el	84.600000	↖ ↗ ↘
+90.120000	6.540000	seqrecalluninstructed3el	92.640000	← ↓
+98.180000	6.520000	seqrecalluninstructed3el	100.700000	→ ↑ ←
+106.240000	6.500000	seqrecalluninstructed3el	108.740000	↑ → ↑
+114.280000	6.520000	seqrecalluninstructed3el	116.800000	↑ ←
+122.320000	6.520000	seqrecalluninstructed3el	124.840000	→ ↓ ←
+130.380000	6.520000	seqrecalluninstructed3el	132.900000	→ ↑ →
+138.400000	6.520000	seqrecalluninstructed3el	140.920000	↘ ↙ ↖
+146.460000	6.520000	seqrecalluninstructed3el	148.980000	↓ ← ↑
+154.500000	6.500000	seqrecalluninstructed3el	157.000000	↗ ↖
+162.540000	6.520000	seqrecalluninstructed3el	165.040000	↙ ↘ ↙
+170.580000	6.540000	seqrecalluninstructed3el	173.100000	↓ →
+178.660000	6.540000	seqrecalluninstructed3el	181.180000	↖ ↙ ↖
+186.720000	6.520000	seqrecalluninstructed3el	189.240000	↘ ↙ ↘
+194.780000	6.520000	seqrecalluninstructed3el	197.300000	↑ →
+202.820000	6.500000	seqrecalluninstructed3el	205.300000	→ ↑
+210.840000	6.500000	seqrecalluninstructed3el	213.320000	← ↑
+218.880000	6.500000	seqrecalluninstructed3el	221.380000	↑ ← ↑
+226.900000	6.520000	seqrecalluninstructed3el	229.420000	↗ ↖ ↙
+234.940000	6.520000	seqrecalluninstructed3el	237.460000	↗ ↘
+242.980000	6.520000	seqrecalluninstructed3el	245.500000	↖ ↙ ↘
+251.000000	6.520000	seqrecalluninstructed3el	253.520000	→ ↓
+259.040000	6.540000	seqrecalluninstructed3el	261.560000	↗ ↖ ↗
+267.080000	6.520000	seqrecalluninstructed3el	269.600000	↓ → ↑
+275.120000	6.520000	seqrecalluninstructed3el	277.620000	Do Nothing
+283.160000	6.540000	seqrecalluninstructed3el	285.680000	↑ → ↓
+291.200000	6.540000	seqrecalluninstructed3el	293.720000	↓ ← ↓
+299.280000	6.520000	seqrecalluninstructed3el	301.800000	← ↓ ←
+307.320000	6.520000	seqrecalluninstructed3el	309.840000	↓ → ↓
+315.380000	6.520000	seqrecalluninstructed3el	317.900000	↖ ↗ ↖
+323.420000	6.520000	seqrecalluninstructed3el	325.940000	↙ ↖ ↗
+331.480000	6.520000	seqrecalluninstructed3el	334.000000	↙ ↖ ↙
+339.540000	6.540000	seqrecalluninstructed3el	342.060000	↘ ↙
+347.600000	6.540000	seqrecalluninstructed3el	350.120000	↑ ← ↓
+355.680000	6.520000	seqrecalluninstructed3el	358.200000	↙ ↘
+363.720000	6.500000	seqrecalluninstructed3el	366.200000	↗ ↘ ↗
+371.760000	6.500000	seqrecalluninstructed3el	374.260000	← ↓ →
+379.780000	6.540000	seqrecalluninstructed3el	382.300000	↙ ↖
+387.840000	6.520000	seqrecalluninstructed3el	390.360000	↘ ↗ ↖
+395.880000	6.520000	seqrecalluninstructed3el	398.400000	↘ ↗
+407.620000	16.140000	seqrecalluninstructed3el	419.760000	↙ ↖
+425.300000	6.520000	seqrecalluninstructed3el	427.820000	↙ ↖ ↗
+433.360000	6.480000	seqrecalluninstructed3el	435.840000	→ ↓ ←
+441.360000	6.500000	seqrecalluninstructed3el	443.860000	↗ ↖
+449.380000	6.500000	seqrecalluninstructed3el	451.880000	← ↓
+457.420000	6.500000	seqrecalluninstructed3el	459.920000	← ↑ ←
+465.440000	6.520000	seqrecalluninstructed3el	467.960000	↖ ↗ ↖
+473.460000	6.520000	seqrecalluninstructed3el	475.980000	↘ ↗ ↘
+481.520000	6.500000	seqrecalluninstructed3el	484.020000	↘ ↙
+489.560000	6.480000	seqrecalluninstructed3el	492.040000	← ↓ →
+497.560000	6.480000	seqrecalluninstructed3el	500.040000	↘ ↗ ↖
+505.540000	6.520000	seqrecalluninstructed3el	508.060000	Do Nothing
+513.560000	6.520000	seqrecalluninstructed3el	516.080000	↗ ↖ ↗
+521.600000	6.520000	seqrecalluninstructed3el	524.120000	↑ ← ↓
+529.640000	6.480000	seqrecalluninstructed3el	532.120000	→ ↓
+537.640000	6.540000	seqrecalluninstructed3el	540.160000	↑ → ↓
+545.680000	6.480000	seqrecalluninstructed3el	548.180000	↘ ↙ ↖
+553.680000	6.520000	seqrecalluninstructed3el	556.200000	↑ → ↑
+561.720000	6.520000	seqrecalluninstructed3el	564.240000	↗ ↘ ↙
+569.740000	6.500000	seqrecalluninstructed3el	572.240000	↖ ↙ ↘
+577.760000	6.480000	seqrecalluninstructed3el	580.240000	→ ↑ ←
+585.760000	6.480000	seqrecalluninstructed3el	588.240000	↘ ↗
+593.760000	6.520000	seqrecalluninstructed3el	596.280000	↖ ↙
+601.780000	6.500000	seqrecalluninstructed3el	604.280000	↖ ↙ ↖
+609.800000	6.520000	seqrecalluninstructed3el	612.320000	↑ ←
+617.840000	6.500000	seqrecalluninstructed3el	620.340000	↓ → ↑
+625.860000	6.480000	seqrecalluninstructed3el	628.340000	↓ ← ↓
+633.860000	6.520000	seqrecalluninstructed3el	636.380000	↗ ↘
+641.920000	6.500000	seqrecalluninstructed3el	644.420000	↘ ↙ ↘
+649.940000	6.500000	seqrecalluninstructed3el	652.440000	← ↑ →
+657.960000	6.520000	seqrecalluninstructed3el	660.460000	↑ →
+666.000000	6.520000	seqrecalluninstructed3el	668.520000	← ↓ ←
+674.040000	6.520000	seqrecalluninstructed3el	676.560000	↗ ↖ ↙
+682.060000	6.500000	seqrecalluninstructed3el	684.560000	→ ↑
+690.060000	6.520000	seqrecalluninstructed3el	692.580000	↙ ↘
+698.100000	6.480000	seqrecalluninstructed3el	700.580000	↖ ↗
+706.100000	6.480000	seqrecalluninstructed3el	708.580000	↗ ↘ ↗
+714.100000	6.480000	seqrecalluninstructed3el	716.580000	↖ ↗ ↘
+722.100000	6.520000	seqrecalluninstructed3el	724.620000	↙ ↘ ↗
+730.140000	6.500000	seqrecalluninstructed3el	732.620000	↓ ←
+738.160000	6.520000	seqrecalluninstructed3el	740.680000	→ ↓ →
+746.200000	6.520000	seqrecalluninstructed3el	748.720000	↓ → ↓
+754.240000	6.480000	seqrecalluninstructed3el	756.720000	↑ ← ↑
+762.240000	6.480000	seqrecalluninstructed3el	764.720000	↓ →
+770.240000	6.480000	seqrecalluninstructed3el	772.720000	↙ ↘ ↙
+778.240000	6.520000	seqrecalluninstructed3el	780.760000	→ ↑ →
+786.280000	6.500000	seqrecalluninstructed3el	788.780000	↙ ↖ ↙
+794.280000	6.520000	seqrecalluninstructed3el	796.800000	↓ ← ↑
+802.340000	6.480000	seqrecalluninstructed3el	804.820000	← ↑
+812.520000	16.300000	seqrecalluninstructed3el	824.820000	↖ ↗ ↖
+830.340000	6.520000	seqrecalluninstructed3el	832.860000	↙ ↖
+838.380000	6.520000	seqrecalluninstructed3el	840.900000	← ↓ →
+846.420000	6.520000	seqrecalluninstructed3el	848.940000	↓ → ↓
+854.460000	6.480000	seqrecalluninstructed3el	856.940000	↑ ← ↑
+862.460000	6.500000	seqrecalluninstructed3el	864.960000	↖ ↙ ↘
+870.500000	6.500000	seqrecalluninstructed3el	873.000000	↙ ↘ ↗
+878.520000	6.520000	seqrecalluninstructed3el	881.040000	↘ ↗ ↘
+886.580000	6.500000	seqrecalluninstructed3el	889.060000	← ↑ →
+894.600000	6.500000	seqrecalluninstructed3el	897.080000	↘ ↙ ↖
+902.620000	6.500000	seqrecalluninstructed3el	905.120000	↓ → ↑
+910.640000	6.520000	seqrecalluninstructed3el	913.160000	→ ↑ →
+918.680000	6.520000	seqrecalluninstructed3el	921.200000	→ ↓ ←
+926.720000	6.520000	seqrecalluninstructed3el	929.220000	↑ ← ↓
+934.760000	6.520000	seqrecalluninstructed3el	937.280000	↓ ← ↓
+942.800000	6.520000	seqrecalluninstructed3el	945.320000	↗ ↖ ↙
+950.820000	6.520000	seqrecalluninstructed3el	953.320000	↘ ↗
+958.860000	6.500000	seqrecalluninstructed3el	961.360000	↗ ↘ ↙
+966.900000	6.480000	seqrecalluninstructed3el	969.380000	↓ ← ↑
+974.900000	6.500000	seqrecalluninstructed3el	977.400000	↑ ←
+982.920000	6.500000	seqrecalluninstructed3el	985.400000	→ ↓
+990.920000	6.520000	seqrecalluninstructed3el	993.440000	↓ →
+998.960000	6.520000	seqrecalluninstructed3el	1001.480000	↙ ↖ ↙
+1007.020000	6.500000	seqrecalluninstructed3el	1009.500000	↗ ↘ ↗
+1015.040000	6.520000	seqrecalluninstructed3el	1017.560000	← ↑
+1023.100000	6.500000	seqrecalluninstructed3el	1025.600000	↗ ↖
+1031.120000	6.500000	seqrecalluninstructed3el	1033.600000	→ ↓ →
+1039.120000	6.500000	seqrecalluninstructed3el	1041.620000	Do Nothing
+1047.140000	6.500000	seqrecalluninstructed3el	1049.640000	↙ ↘
+1055.160000	6.520000	seqrecalluninstructed3el	1057.680000	↑ → ↑
+1063.220000	6.500000	seqrecalluninstructed3el	1065.720000	↗ ↘
+1071.240000	6.520000	seqrecalluninstructed3el	1073.760000	← ↓ ←
+1079.280000	6.500000	seqrecalluninstructed3el	1081.780000	↘ ↙
+1087.320000	6.480000	seqrecalluninstructed3el	1089.800000	→ ↑
+1095.320000	6.520000	seqrecalluninstructed3el	1097.840000	↙ ↘ ↙
+1103.340000	6.520000	seqrecalluninstructed3el	1105.860000	↘ ↙ ↘
+1111.400000	6.520000	seqrecalluninstructed3el	1113.920000	→ ↑ ←
+1119.420000	6.520000	seqrecalluninstructed3el	1121.940000	↘ ↗ ↖
+1127.480000	6.500000	seqrecalluninstructed3el	1129.960000	↙ ↖ ↗
+1135.500000	6.520000	seqrecalluninstructed3el	1138.020000	↖ ↙ ↖
+1143.520000	6.520000	seqrecalluninstructed3el	1146.040000	↖ ↗
+1151.580000	6.520000	seqrecalluninstructed3el	1154.100000	← ↑ ←
+1159.620000	6.520000	seqrecalluninstructed3el	1162.140000	↖ ↗ ↘
+1167.640000	6.520000	seqrecalluninstructed3el	1170.160000	↓ ←
+1175.700000	6.520000	seqrecalluninstructed3el	1178.220000	↖ ↙
+1183.740000	6.520000	seqrecalluninstructed3el	1186.260000	↑ →
+1191.800000	6.520000	seqrecalluninstructed3el	1194.300000	↑ → ↓
+1199.820000	6.520000	seqrecalluninstructed3el	1202.340000	← ↓
+1207.860000	6.520000	seqrecalluninstructed3el	1210.360000	↗ ↖ ↗
+1219.600000	16.060000	seqrecalluninstructed3el	1231.640000	↗ ↘ ↗
+1237.160000	6.520000	seqrecalluninstructed3el	1239.680000	↓ ← ↓
+1245.220000	6.500000	seqrecalluninstructed3el	1247.720000	↖ ↙ ↘
+1253.260000	6.500000	seqrecalluninstructed3el	1255.740000	← ↑
+1261.280000	6.540000	seqrecalluninstructed3el	1263.800000	↙ ↖ ↗
+1269.360000	6.520000	seqrecalluninstructed3el	1271.880000	↓ → ↓
+1277.400000	6.500000	seqrecalluninstructed3el	1279.880000	↗ ↖ ↗
+1285.440000	6.540000	seqrecalluninstructed3el	1287.960000	↑ → ↑
+1293.500000	6.520000	seqrecalluninstructed3el	1296.020000	↑ ←
+1301.560000	6.520000	seqrecalluninstructed3el	1304.080000	↓ ← ↑
+1309.600000	6.520000	seqrecalluninstructed3el	1312.120000	↖ ↗ ↘
+1317.640000	6.500000	seqrecalluninstructed3el	1320.120000	↑ → ↓
+1325.660000	6.500000	seqrecalluninstructed3el	1328.140000	↑ →
+1333.680000	6.520000	seqrecalluninstructed3el	1336.200000	← ↑ ←
+1341.720000	6.520000	seqrecalluninstructed3el	1344.240000	↘ ↗
+1349.760000	6.520000	seqrecalluninstructed3el	1352.280000	↓ ←
+1357.780000	6.540000	seqrecalluninstructed3el	1360.300000	↙ ↘
+1365.840000	6.520000	seqrecalluninstructed3el	1368.360000	↖ ↙ ↖
+1373.860000	6.540000	seqrecalluninstructed3el	1376.400000	↗ ↖ ↙
+1381.900000	6.520000	seqrecalluninstructed3el	1384.420000	→ ↓ ←
+1389.960000	6.520000	seqrecalluninstructed3el	1392.480000	← ↑ →
+1398.000000	6.540000	seqrecalluninstructed3el	1400.520000	↑ ← ↓
+1406.080000	6.500000	seqrecalluninstructed3el	1408.580000	↙ ↖
+1414.080000	6.520000	seqrecalluninstructed3el	1416.600000	↖ ↗
+1422.140000	6.500000	seqrecalluninstructed3el	1424.620000	↓ →
+1430.160000	6.500000	seqrecalluninstructed3el	1432.660000	↙ ↘ ↙
+1438.180000	6.520000	seqrecalluninstructed3el	1440.700000	← ↓ ←
+1446.220000	6.520000	seqrecalluninstructed3el	1448.740000	↖ ↗ ↖
+1454.260000	6.540000	seqrecalluninstructed3el	1456.780000	↗ ↖
+1462.320000	6.520000	seqrecalluninstructed3el	1464.840000	↖ ↙
+1470.360000	6.520000	seqrecalluninstructed3el	1472.880000	→ ↓
+1478.380000	6.500000	seqrecalluninstructed3el	1480.880000	→ ↑ →
+1486.380000	6.520000	seqrecalluninstructed3el	1488.900000	← ↓ →
+1494.440000	6.520000	seqrecalluninstructed3el	1496.960000	↗ ↘ ↙
+1502.460000	6.540000	seqrecalluninstructed3el	1505.000000	↙ ↖ ↙
+1510.520000	6.500000	seqrecalluninstructed3el	1513.000000	↓ → ↑
+1518.540000	6.520000	seqrecalluninstructed3el	1521.060000	← ↓
+1526.580000	6.520000	seqrecalluninstructed3el	1529.100000	↑ ← ↑
+1534.620000	6.500000	seqrecalluninstructed3el	1537.100000	↗ ↘
+1542.640000	6.520000	seqrecalluninstructed3el	1545.140000	Do Nothing
+1550.680000	6.520000	seqrecalluninstructed3el	1553.200000	↘ ↗ ↖
+1558.720000	6.520000	seqrecalluninstructed3el	1561.240000	→ ↓ →
+1566.760000	6.520000	seqrecalluninstructed3el	1569.280000	↙ ↘ ↗
+1574.800000	6.500000	seqrecalluninstructed3el	1577.300000	↘ ↙ ↘
+1582.820000	6.520000	seqrecalluninstructed3el	1585.340000	↘ ↙ ↖
+1590.880000	6.520000	seqrecalluninstructed3el	1593.380000	→ ↑ ←
+1598.900000	6.500000	seqrecalluninstructed3el	1601.400000	↘ ↗ ↘
+1606.940000	6.520000	seqrecalluninstructed3el	1609.460000	→ ↑
+1614.980000	6.520000	seqrecalluninstructed3el	1617.480000	↘ ↙
+1624.920000	16.300000	seqrecalluninstructed3el	1637.200000	↘ ↙ ↘
+1642.720000	6.520000	seqrecalluninstructed3el	1645.240000	→ ↓
+1650.780000	6.500000	seqrecalluninstructed3el	1653.280000	↑ ← ↓
+1658.800000	6.520000	seqrecalluninstructed3el	1661.320000	↙ ↘ ↙
+1666.860000	6.540000	seqrecalluninstructed3el	1669.380000	↑ → ↑
+1674.920000	6.540000	seqrecalluninstructed3el	1677.440000	↓ ← ↑
+1682.980000	6.540000	seqrecalluninstructed3el	1685.500000	↗ ↘ ↙
+1691.040000	6.480000	seqrecalluninstructed3el	1693.520000	↙ ↖ ↙
+1699.060000	6.520000	seqrecalluninstructed3el	1701.580000	→ ↓ →
+1707.100000	6.520000	seqrecalluninstructed3el	1709.600000	→ ↓ ←
+1715.140000	6.520000	seqrecalluninstructed3el	1717.640000	← ↓ ←
+1723.180000	6.500000	seqrecalluninstructed3el	1725.680000	↓ →
+1731.200000	6.520000	seqrecalluninstructed3el	1733.720000	Do Nothing
+1739.240000	6.540000	seqrecalluninstructed3el	1741.760000	↘ ↙
+1747.300000	6.520000	seqrecalluninstructed3el	1749.820000	→ ↑ ←
+1755.340000	6.520000	seqrecalluninstructed3el	1757.860000	↘ ↗ ↖
+1763.400000	6.520000	seqrecalluninstructed3el	1765.920000	↗ ↖ ↙
+1771.420000	6.500000	seqrecalluninstructed3el	1773.920000	↖ ↗ ↖
+1779.440000	6.500000	seqrecalluninstructed3el	1781.940000	↙ ↖ ↗
+1787.480000	6.520000	seqrecalluninstructed3el	1789.980000	↓ ← ↓
+1795.500000	6.520000	seqrecalluninstructed3el	1798.020000	↖ ↗
+1803.540000	6.520000	seqrecalluninstructed3el	1806.060000	← ↓
+1811.600000	6.520000	seqrecalluninstructed3el	1814.120000	↓ → ↓
+1819.640000	6.500000	seqrecalluninstructed3el	1822.120000	↗ ↖ ↗
+1827.660000	6.520000	seqrecalluninstructed3el	1830.180000	→ ↑ →
+1835.700000	6.500000	seqrecalluninstructed3el	1838.180000	↖ ↙ ↘
+1843.700000	6.520000	seqrecalluninstructed3el	1846.200000	↑ ←
+1851.720000	6.540000	seqrecalluninstructed3el	1854.240000	↙ ↘ ↗
+1859.800000	6.520000	seqrecalluninstructed3el	1862.300000	↑ ← ↑
+1867.820000	6.520000	seqrecalluninstructed3el	1870.320000	← ↑ →
+1875.880000	6.540000	seqrecalluninstructed3el	1878.400000	→ ↑
+1883.920000	6.520000	seqrecalluninstructed3el	1886.440000	← ↑
+1891.980000	6.520000	seqrecalluninstructed3el	1894.500000	↗ ↖
+1900.000000	6.540000	seqrecalluninstructed3el	1902.520000	↓ ←
+1908.060000	6.540000	seqrecalluninstructed3el	1910.580000	↗ ↘
+1916.120000	6.520000	seqrecalluninstructed3el	1918.640000	↓ → ↑
+1924.180000	6.500000	seqrecalluninstructed3el	1926.660000	← ↑ ←
+1932.200000	6.540000	seqrecalluninstructed3el	1934.720000	↘ ↗
+1940.280000	6.520000	seqrecalluninstructed3el	1942.800000	↖ ↙ ↖
+1948.320000	6.540000	seqrecalluninstructed3el	1950.840000	↙ ↖
+1956.400000	6.520000	seqrecalluninstructed3el	1958.920000	↑ → ↓
+1964.440000	6.520000	seqrecalluninstructed3el	1966.940000	↖ ↙
+1972.500000	6.520000	seqrecalluninstructed3el	1975.000000	← ↓ →
+1980.520000	6.540000	seqrecalluninstructed3el	1983.040000	↑ →
+1988.600000	6.520000	seqrecalluninstructed3el	1991.120000	↗ ↘ ↗
+1996.660000	6.540000	seqrecalluninstructed3el	1999.180000	↘ ↗ ↘
+2004.720000	6.520000	seqrecalluninstructed3el	2007.240000	↘ ↙ ↖
+2012.780000	6.540000	seqrecalluninstructed3el	2015.300000	↙ ↘
+2020.820000	6.540000	seqrecalluninstructed3el	2023.340000	↖ ↗ ↘
+2030.540000	16.220000	seqrecalluninstructed3el	2042.740000	↖ ↙
+2048.280000	6.520000	seqrecalluninstructed3el	2050.800000	↗ ↖ ↗
+2056.340000	6.540000	seqrecalluninstructed3el	2058.860000	↖ ↗ ↖
+2064.400000	6.520000	seqrecalluninstructed3el	2066.900000	↑ →
+2072.460000	6.540000	seqrecalluninstructed3el	2074.980000	↓ → ↓
+2080.500000	6.540000	seqrecalluninstructed3el	2083.020000	Do Nothing
+2088.580000	6.520000	seqrecalluninstructed3el	2091.100000	← ↑
+2096.620000	6.540000	seqrecalluninstructed3el	2099.140000	↙ ↖
+2104.680000	6.540000	seqrecalluninstructed3el	2107.200000	↖ ↙ ↖
+2112.760000	6.520000	seqrecalluninstructed3el	2115.260000	→ ↓ ←
+2120.800000	6.520000	seqrecalluninstructed3el	2123.300000	↘ ↙
+2128.860000	6.540000	seqrecalluninstructed3el	2131.380000	↙ ↘ ↗
+2136.920000	6.520000	seqrecalluninstructed3el	2139.420000	← ↓ ←
+2144.960000	6.540000	seqrecalluninstructed3el	2147.480000	↗ ↘
+2153.000000	6.540000	seqrecalluninstructed3el	2155.520000	↖ ↙ ↘
+2161.060000	6.540000	seqrecalluninstructed3el	2163.580000	↘ ↙ ↖
+2169.100000	6.540000	seqrecalluninstructed3el	2171.620000	↙ ↖ ↙
+2177.160000	6.540000	seqrecalluninstructed3el	2179.680000	↖ ↗
+2185.220000	6.540000	seqrecalluninstructed3el	2187.740000	→ ↑
+2193.280000	6.540000	seqrecalluninstructed3el	2195.800000	↑ → ↓
+2201.360000	6.520000	seqrecalluninstructed3el	2203.860000	↗ ↖ ↙
+2209.400000	6.540000	seqrecalluninstructed3el	2211.920000	↘ ↗
+2217.480000	6.520000	seqrecalluninstructed3el	2220.000000	↓ ← ↓
+2225.520000	6.520000	seqrecalluninstructed3el	2228.040000	↓ ← ↑
+2233.580000	6.520000	seqrecalluninstructed3el	2236.100000	↑ ← ↑
+2241.640000	6.540000	seqrecalluninstructed3el	2244.160000	↖ ↗ ↘
+2249.700000	6.540000	seqrecalluninstructed3el	2252.220000	↑ ←
+2257.780000	6.520000	seqrecalluninstructed3el	2260.300000	← ↓
+2265.820000	6.540000	seqrecalluninstructed3el	2268.340000	↑ → ↑
+2273.880000	6.540000	seqrecalluninstructed3el	2276.400000	→ ↑ →
+2281.960000	6.520000	seqrecalluninstructed3el	2284.480000	← ↑ ←
+2289.980000	6.540000	seqrecalluninstructed3el	2292.500000	↗ ↘ ↙
+2298.060000	6.520000	seqrecalluninstructed3el	2300.560000	→ ↓
+2306.080000	6.540000	seqrecalluninstructed3el	2308.600000	↘ ↗ ↖
+2314.160000	6.520000	seqrecalluninstructed3el	2316.660000	→ ↑ ←
+2322.180000	6.540000	seqrecalluninstructed3el	2324.700000	↙ ↖ ↗
+2330.260000	6.540000	seqrecalluninstructed3el	2332.780000	↓ →
+2338.320000	6.540000	seqrecalluninstructed3el	2340.840000	↘ ↙ ↘
+2346.380000	6.540000	seqrecalluninstructed3el	2348.900000	↘ ↗ ↘
+2354.460000	6.540000	seqrecalluninstructed3el	2356.980000	↗ ↘ ↗
+2362.520000	6.540000	seqrecalluninstructed3el	2365.040000	→ ↓ →
+2370.580000	6.520000	seqrecalluninstructed3el	2373.100000	↓ → ↑
+2378.640000	6.540000	seqrecalluninstructed3el	2381.160000	↗ ↖
+2386.700000	6.540000	seqrecalluninstructed3el	2389.220000	↑ ← ↓
+2394.780000	6.520000	seqrecalluninstructed3el	2397.300000	← ↑ →
+2402.820000	6.540000	seqrecalluninstructed3el	2405.340000	↙ ↘
+2410.880000	6.540000	seqrecalluninstructed3el	2413.400000	← ↓ →
+2418.960000	6.540000	seqrecalluninstructed3el	2421.480000	↓ ←
+2427.020000	6.520000	seqrecalluninstructed3el	2429.520000	↙ ↘ ↙
+2436.920000	16.300000	seqrecalluninstructed3el	2449.200000	→ ↑ →
+2454.740000	6.540000	seqrecalluninstructed3el	2457.260000	← ↑
+2462.820000	6.540000	seqrecalluninstructed3el	2465.340000	↘ ↙ ↖
+2470.880000	6.500000	seqrecalluninstructed3el	2473.380000	Do Nothing
+2478.920000	6.540000	seqrecalluninstructed3el	2481.440000	→ ↓
+2486.980000	6.540000	seqrecalluninstructed3el	2489.500000	↘ ↗
+2495.060000	6.520000	seqrecalluninstructed3el	2497.560000	← ↑ →
+2503.120000	6.540000	seqrecalluninstructed3el	2505.640000	↖ ↙ ↖
+2511.180000	6.540000	seqrecalluninstructed3el	2513.700000	↖ ↙
+2519.240000	6.520000	seqrecalluninstructed3el	2521.760000	↓ → ↓
+2527.280000	6.520000	seqrecalluninstructed3el	2529.780000	↙ ↘ ↙
+2535.340000	6.520000	seqrecalluninstructed3el	2537.840000	← ↓ ←
+2543.360000	6.520000	seqrecalluninstructed3el	2545.860000	↙ ↖
+2551.400000	6.540000	seqrecalluninstructed3el	2553.920000	↗ ↖
+2559.460000	6.520000	seqrecalluninstructed3el	2561.980000	← ↑ ←
+2567.520000	6.520000	seqrecalluninstructed3el	2570.040000	← ↓ →
+2575.560000	6.520000	seqrecalluninstructed3el	2578.080000	→ ↑ ←
+2583.620000	6.520000	seqrecalluninstructed3el	2586.120000	↖ ↗ ↘
+2591.640000	6.540000	seqrecalluninstructed3el	2594.180000	↙ ↖ ↙
+2599.720000	6.540000	seqrecalluninstructed3el	2602.240000	↑ → ↑
+2607.780000	6.520000	seqrecalluninstructed3el	2610.300000	↖ ↗ ↖
+2615.840000	6.520000	seqrecalluninstructed3el	2618.360000	↙ ↘
+2623.880000	6.540000	seqrecalluninstructed3el	2626.400000	← ↓
+2631.960000	6.520000	seqrecalluninstructed3el	2634.480000	↗ ↘ ↗
+2640.020000	6.540000	seqrecalluninstructed3el	2642.540000	↓ ← ↓
+2648.080000	6.540000	seqrecalluninstructed3el	2650.600000	↑ ←
+2656.140000	6.540000	seqrecalluninstructed3el	2658.660000	→ ↓ ←
+2664.200000	6.520000	seqrecalluninstructed3el	2666.720000	↘ ↙ ↘
+2672.260000	6.520000	seqrecalluninstructed3el	2674.780000	↓ → ↑
+2680.300000	6.500000	seqrecalluninstructed3el	2682.780000	↙ ↖ ↗
+2688.340000	6.520000	seqrecalluninstructed3el	2690.860000	↑ ← ↓
+2696.360000	6.520000	seqrecalluninstructed3el	2698.880000	↗ ↘
+2704.400000	6.500000	seqrecalluninstructed3el	2706.900000	↙ ↘ ↗
+2712.440000	6.500000	seqrecalluninstructed3el	2714.940000	↘ ↙
+2720.460000	6.520000	seqrecalluninstructed3el	2722.960000	↗ ↖ ↗
+2728.480000	6.520000	seqrecalluninstructed3el	2731.000000	↖ ↗
+2736.540000	6.520000	seqrecalluninstructed3el	2739.060000	↑ ← ↑
+2744.580000	6.520000	seqrecalluninstructed3el	2747.100000	↓ →
+2752.640000	6.500000	seqrecalluninstructed3el	2755.120000	↘ ↗ ↖
+2760.660000	6.520000	seqrecalluninstructed3el	2763.180000	↗ ↘ ↙
+2768.720000	6.540000	seqrecalluninstructed3el	2771.240000	↑ → ↓
+2776.780000	6.540000	seqrecalluninstructed3el	2779.300000	↑ →
+2784.860000	6.500000	seqrecalluninstructed3el	2787.340000	↘ ↗ ↘
+2792.880000	6.520000	seqrecalluninstructed3el	2795.400000	↖ ↙ ↘
+2800.940000	6.520000	seqrecalluninstructed3el	2803.460000	→ ↓ →
+2808.980000	6.520000	seqrecalluninstructed3el	2811.500000	↗ ↖ ↙
+2817.040000	6.520000	seqrecalluninstructed3el	2819.560000	↓ ←
+2825.080000	6.540000	seqrecalluninstructed3el	2827.600000	↓ ← ↑
+2833.140000	6.540000	seqrecalluninstructed3el	2835.660000	→ ↑
+2844.640000	16.400000	seqrecalluninstructed3el	2857.040000	↖ ↗
+2862.580000	6.520000	seqrecalluninstructed3el	2865.080000	→ ↓ →
+2870.620000	6.520000	seqrecalluninstructed3el	2873.140000	↗ ↘ ↙
+2878.680000	6.520000	seqrecalluninstructed3el	2881.200000	↑ ←
+2886.720000	6.520000	seqrecalluninstructed3el	2889.240000	↖ ↙ ↘
+2894.760000	6.520000	seqrecalluninstructed3el	2897.280000	↗ ↘ ↗
+2902.820000	6.520000	seqrecalluninstructed3el	2905.340000	↓ ←
+2910.840000	6.520000	seqrecalluninstructed3el	2913.360000	→ ↓ ←
+2918.900000	6.500000	seqrecalluninstructed3el	2921.400000	← ↓
+2926.920000	6.520000	seqrecalluninstructed3el	2929.420000	↘ ↗ ↖
+2934.940000	6.520000	seqrecalluninstructed3el	2937.460000	→ ↑ →
+2943.000000	6.520000	seqrecalluninstructed3el	2945.520000	↗ ↖ ↙
+2951.040000	6.520000	seqrecalluninstructed3el	2953.560000	→ ↑
+2959.100000	6.520000	seqrecalluninstructed3el	2961.620000	↗ ↖
+2967.120000	6.520000	seqrecalluninstructed3el	2969.640000	↑ ← ↑
+2975.140000	6.540000	seqrecalluninstructed3el	2977.660000	Do Nothing
+2983.200000	6.500000	seqrecalluninstructed3el	2985.680000	↓ ← ↓
+2991.220000	6.520000	seqrecalluninstructed3el	2993.740000	↖ ↙ ↖
+2999.280000	6.520000	seqrecalluninstructed3el	3001.800000	↓ → ↓
+3007.320000	6.520000	seqrecalluninstructed3el	3009.840000	← ↑ →
+3015.360000	6.520000	seqrecalluninstructed3el	3017.880000	↙ ↘ ↙
+3023.400000	6.500000	seqrecalluninstructed3el	3025.880000	↗ ↖ ↗
+3031.420000	6.520000	seqrecalluninstructed3el	3033.940000	↘ ↗ ↘
+3039.440000	6.540000	seqrecalluninstructed3el	3041.960000	↖ ↗ ↘
+3047.500000	6.520000	seqrecalluninstructed3el	3050.020000	→ ↓
+3055.540000	6.540000	seqrecalluninstructed3el	3058.060000	↘ ↗
+3063.600000	6.540000	seqrecalluninstructed3el	3066.120000	↓ ← ↑
+3071.640000	6.520000	seqrecalluninstructed3el	3074.160000	↙ ↘
+3079.680000	6.520000	seqrecalluninstructed3el	3082.200000	↑ → ↑
+3087.720000	6.520000	seqrecalluninstructed3el	3090.240000	↘ ↙
+3095.740000	6.540000	seqrecalluninstructed3el	3098.260000	↑ → ↓
+3103.820000	6.500000	seqrecalluninstructed3el	3106.300000	→ ↑ ←
+3111.820000	6.520000	seqrecalluninstructed3el	3114.340000	← ↑ ←
+3119.840000	6.500000	seqrecalluninstructed3el	3122.340000	↙ ↖ ↗
+3127.860000	6.540000	seqrecalluninstructed3el	3130.380000	↖ ↙
+3135.920000	6.520000	seqrecalluninstructed3el	3138.440000	↙ ↖
+3143.960000	6.540000	seqrecalluninstructed3el	3146.480000	↘ ↙ ↘
+3152.020000	6.520000	seqrecalluninstructed3el	3154.520000	↓ →
+3160.040000	6.520000	seqrecalluninstructed3el	3162.560000	↖ ↗ ↖
+3168.100000	6.520000	seqrecalluninstructed3el	3170.620000	↑ →
+3176.140000	6.520000	seqrecalluninstructed3el	3178.660000	← ↑
+3184.180000	6.520000	seqrecalluninstructed3el	3186.700000	↙ ↘ ↗
+3192.220000	6.500000	seqrecalluninstructed3el	3194.720000	↗ ↘
+3200.220000	6.500000	seqrecalluninstructed3el	3202.720000	← ↓ ←
+3208.220000	6.520000	seqrecalluninstructed3el	3210.740000	↘ ↙ ↖
+3216.240000	6.500000	seqrecalluninstructed3el	3218.740000	↑ ← ↓
+3224.260000	6.480000	seqrecalluninstructed3el	3226.740000	↙ ↖ ↙
+3232.260000	6.520000	seqrecalluninstructed3el	3234.780000	← ↓ →
+3240.300000	6.520000	seqrecalluninstructed3el	3242.820000	↓ → ↑
+3252.000000	16.220000	seqrecalluninstructed3el	3264.220000	← ↓
+3269.720000	6.500000	seqrecalluninstructed3el	3272.220000	→ ↓ →
+3277.740000	6.520000	seqrecalluninstructed3el	3280.260000	↙ ↖
+3285.800000	6.500000	seqrecalluninstructed3el	3288.300000	→ ↑ ←
+3293.800000	6.520000	seqrecalluninstructed3el	3296.320000	↘ ↗
+3301.840000	6.480000	seqrecalluninstructed3el	3304.320000	↘ ↗ ↖
+3309.860000	6.480000	seqrecalluninstructed3el	3312.340000	↓ ← ↓
+3317.860000	6.500000	seqrecalluninstructed3el	3320.360000	↓ → ↓
+3325.880000	6.480000	seqrecalluninstructed3el	3328.360000	↓ → ↑
+3333.880000	6.480000	seqrecalluninstructed3el	3336.360000	← ↑ →
+3341.880000	6.500000	seqrecalluninstructed3el	3344.380000	↗ ↖ ↙
+3349.900000	6.520000	seqrecalluninstructed3el	3352.420000	↖ ↙
+3357.920000	6.520000	seqrecalluninstructed3el	3360.440000	↙ ↘ ↗
+3365.960000	6.500000	seqrecalluninstructed3el	3368.460000	↑ →
+3373.980000	6.520000	seqrecalluninstructed3el	3376.500000	↗ ↘ ↙
+3382.000000	6.500000	seqrecalluninstructed3el	3384.500000	↓ →
+3390.000000	6.520000	seqrecalluninstructed3el	3392.520000	← ↓ →
+3398.020000	6.500000	seqrecalluninstructed3el	3400.520000	← ↑ ←
+3406.040000	6.480000	seqrecalluninstructed3el	3408.520000	↘ ↙ ↖
+3414.040000	6.480000	seqrecalluninstructed3el	3416.520000	← ↓ ←
+3422.040000	6.480000	seqrecalluninstructed3el	3424.520000	↖ ↙ ↖
+3430.040000	6.480000	seqrecalluninstructed3el	3432.520000	↗ ↘
+3438.040000	6.520000	seqrecalluninstructed3el	3440.560000	← ↑
+3446.080000	6.480000	seqrecalluninstructed3el	3448.560000	↙ ↘ ↙
+3454.080000	6.520000	seqrecalluninstructed3el	3456.600000	↑ → ↓
+3462.100000	6.520000	seqrecalluninstructed3el	3464.620000	↓ ← ↑
+3470.140000	6.500000	seqrecalluninstructed3el	3472.620000	→ ↑ →
+3478.160000	6.520000	seqrecalluninstructed3el	3480.680000	↖ ↗ ↖
+3486.200000	6.520000	seqrecalluninstructed3el	3488.720000	↖ ↙ ↘
+3494.240000	6.520000	seqrecalluninstructed3el	3496.760000	↘ ↗ ↘
+3502.280000	6.520000	seqrecalluninstructed3el	3504.800000	↑ ← ↑
+3510.320000	6.500000	seqrecalluninstructed3el	3512.820000	↙ ↘
+3518.340000	6.520000	seqrecalluninstructed3el	3520.860000	↑ → ↑
+3526.380000	6.480000	seqrecalluninstructed3el	3528.860000	↙ ↖ ↙
+3534.380000	6.480000	seqrecalluninstructed3el	3536.860000	↘ ↙ ↘
+3542.380000	6.480000	seqrecalluninstructed3el	3544.860000	↙ ↖ ↗
+3550.380000	6.520000	seqrecalluninstructed3el	3552.900000	→ ↓
+3558.400000	6.520000	seqrecalluninstructed3el	3560.920000	→ ↑
+3566.420000	6.500000	seqrecalluninstructed3el	3568.920000	Do Nothing
+3574.440000	6.520000	seqrecalluninstructed3el	3576.960000	↘ ↙
+3582.500000	6.520000	seqrecalluninstructed3el	3585.020000	↓ ←
+3590.520000	6.500000	seqrecalluninstructed3el	3593.020000	↖ ↗ ↘
+3598.540000	6.520000	seqrecalluninstructed3el	3601.060000	↑ ←
+3606.580000	6.520000	seqrecalluninstructed3el	3609.100000	↗ ↖ ↗
+3614.600000	6.520000	seqrecalluninstructed3el	3617.120000	↖ ↗
+3622.640000	6.520000	seqrecalluninstructed3el	3625.160000	↑ ← ↓
+3630.680000	6.480000	seqrecalluninstructed3el	3633.160000	→ ↓ ←
+3638.680000	6.500000	seqrecalluninstructed3el	3641.180000	↗ ↖
+3646.700000	6.520000	seqrecalluninstructed3el	3649.220000	↗ ↘ ↗
+3658.340000	16.140000	seqrecalluninstructed3el	3670.480000	↙ ↘ ↗
+3676.000000	6.500000	seqrecalluninstructed3el	3678.500000	↙ ↘ ↙
+3684.020000	6.540000	seqrecalluninstructed3el	3686.540000	↓ ←
+3692.080000	6.500000	seqrecalluninstructed3el	3694.580000	↖ ↗ ↖
+3700.080000	6.540000	seqrecalluninstructed3el	3702.600000	← ↑ ←
+3708.160000	6.520000	seqrecalluninstructed3el	3710.680000	↖ ↙ ↖
+3716.200000	6.500000	seqrecalluninstructed3el	3718.680000	↑ ←
+3724.220000	6.520000	seqrecalluninstructed3el	3726.740000	↑ →
+3732.260000	6.520000	seqrecalluninstructed3el	3734.780000	↖ ↙
+3740.300000	6.520000	seqrecalluninstructed3el	3742.820000	↘ ↗ ↖
+3748.340000	6.540000	seqrecalluninstructed3el	3750.860000	↑ → ↓
+3756.380000	6.520000	seqrecalluninstructed3el	3758.900000	↙ ↖ ↗
+3764.420000	6.520000	seqrecalluninstructed3el	3766.940000	→ ↑ ←
+3772.460000	6.520000	seqrecalluninstructed3el	3774.980000	← ↑ →
+3780.480000	6.520000	seqrecalluninstructed3el	3783.000000	↖ ↗ ↘
+3788.520000	6.500000	seqrecalluninstructed3el	3791.000000	↙ ↖ ↙
+3796.560000	6.500000	seqrecalluninstructed3el	3799.060000	↑ ← ↓
+3804.560000	6.520000	seqrecalluninstructed3el	3807.080000	↘ ↗
+3812.580000	6.500000	seqrecalluninstructed3el	3815.080000	↗ ↘ ↙
+3820.620000	6.500000	seqrecalluninstructed3el	3823.120000	↓ ← ↓
+3828.660000	6.500000	seqrecalluninstructed3el	3831.140000	↓ →
+3836.660000	6.520000	seqrecalluninstructed3el	3839.180000	↘ ↙
+3844.700000	6.560000	seqrecalluninstructed3el	3847.240000	→ ↑
+3852.760000	6.520000	seqrecalluninstructed3el	3855.260000	Do Nothing
+3860.780000	6.500000	seqrecalluninstructed3el	3863.280000	↑ → ↑
+3868.820000	6.520000	seqrecalluninstructed3el	3871.340000	↗ ↖ ↙
+3876.860000	6.520000	seqrecalluninstructed3el	3879.360000	↙ ↘
+3884.880000	6.500000	seqrecalluninstructed3el	3887.380000	↘ ↙ ↘
+3892.920000	6.500000	seqrecalluninstructed3el	3895.420000	↙ ↖
+3900.940000	6.500000	seqrecalluninstructed3el	3903.440000	↓ → ↑
+3908.960000	6.480000	seqrecalluninstructed3el	3911.440000	↖ ↙ ↘
+3916.960000	6.500000	seqrecalluninstructed3el	3919.440000	↓ → ↓
+3924.960000	6.520000	seqrecalluninstructed3el	3927.480000	← ↑
+3933.000000	6.520000	seqrecalluninstructed3el	3935.520000	↓ ← ↑
+3941.040000	6.500000	seqrecalluninstructed3el	3943.540000	→ ↓ →
+3949.060000	6.500000	seqrecalluninstructed3el	3951.560000	→ ↓
+3957.080000	6.500000	seqrecalluninstructed3el	3959.580000	↗ ↘ ↗
+3965.100000	6.540000	seqrecalluninstructed3el	3967.620000	← ↓ →
+3973.160000	6.520000	seqrecalluninstructed3el	3975.680000	↘ ↗ ↘
+3981.200000	6.520000	seqrecalluninstructed3el	3983.720000	← ↓ ←
+3989.260000	6.520000	seqrecalluninstructed3el	3991.760000	↗ ↖ ↗
+3997.280000	6.520000	seqrecalluninstructed3el	3999.800000	← ↓
+4005.320000	6.520000	seqrecalluninstructed3el	4007.840000	→ ↑ →
+4013.360000	6.520000	seqrecalluninstructed3el	4015.880000	↖ ↗
+4021.400000	6.520000	seqrecalluninstructed3el	4023.920000	↗ ↖
+4029.440000	6.500000	seqrecalluninstructed3el	4031.940000	→ ↓ ←
+4037.460000	6.520000	seqrecalluninstructed3el	4039.980000	↘ ↙ ↖
+4045.480000	6.500000	seqrecalluninstructed3el	4047.980000	↑ ← ↑
+4053.480000	6.540000	seqrecalluninstructed3el	4056.000000	↗ ↘
+4065.200000	16.260000	seqrecalluninstructed3el	4077.440000	↗ ↘ ↗
+4082.980000	6.520000	seqrecalluninstructed3el	4085.500000	→ ↑ ←
+4091.040000	6.520000	seqrecalluninstructed3el	4093.560000	← ↓ →
+4099.080000	6.540000	seqrecalluninstructed3el	4101.600000	← ↑ →
+4107.140000	6.540000	seqrecalluninstructed3el	4109.660000	↙ ↖ ↗
+4115.200000	6.520000	seqrecalluninstructed3el	4117.720000	↖ ↗
+4123.240000	6.500000	seqrecalluninstructed3el	4125.740000	↓ → ↓
+4131.280000	6.520000	seqrecalluninstructed3el	4133.800000	↖ ↗ ↘
+4139.320000	6.520000	seqrecalluninstructed3el	4141.840000	↓ ←
+4147.360000	6.520000	seqrecalluninstructed3el	4149.880000	→ ↓ →
+4155.400000	6.520000	seqrecalluninstructed3el	4157.920000	↘ ↙ ↖
+4163.460000	6.520000	seqrecalluninstructed3el	4165.980000	← ↓ ←
+4171.500000	6.500000	seqrecalluninstructed3el	4174.000000	↓ →
+4179.540000	6.520000	seqrecalluninstructed3el	4182.060000	↙ ↖
+4187.580000	6.520000	seqrecalluninstructed3el	4190.100000	↘ ↗
+4195.640000	6.500000	seqrecalluninstructed3el	4198.120000	↓ → ↑
+4203.660000	6.500000	seqrecalluninstructed3el	4206.160000	↖ ↙ ↖
+4211.680000	6.520000	seqrecalluninstructed3el	4214.200000	↘ ↙
+4219.720000	6.520000	seqrecalluninstructed3el	4222.240000	↗ ↖ ↙
+4227.760000	6.500000	seqrecalluninstructed3el	4230.240000	↖ ↙
+4235.780000	6.520000	seqrecalluninstructed3el	4238.300000	↙ ↘ ↗
+4243.800000	6.520000	seqrecalluninstructed3el	4246.320000	→ ↑
+4251.860000	6.520000	seqrecalluninstructed3el	4254.380000	→ ↑ →
+4259.900000	6.520000	seqrecalluninstructed3el	4262.420000	↓ ← ↓
+4267.960000	6.520000	seqrecalluninstructed3el	4270.460000	↖ ↙ ↘
+4275.980000	6.520000	seqrecalluninstructed3el	4278.500000	↑ ← ↑
+4284.040000	6.500000	seqrecalluninstructed3el	4286.540000	↑ ← ↓
+4292.080000	6.520000	seqrecalluninstructed3el	4294.600000	← ↓
+4300.100000	6.520000	seqrecalluninstructed3el	4302.620000	↑ → ↑
+4308.160000	6.520000	seqrecalluninstructed3el	4310.680000	→ ↓ ←
+4316.200000	6.520000	seqrecalluninstructed3el	4318.720000	↙ ↖ ↙
+4324.240000	6.520000	seqrecalluninstructed3el	4326.760000	↙ ↘
+4332.280000	6.520000	seqrecalluninstructed3el	4334.800000	↗ ↘
+4340.300000	6.520000	seqrecalluninstructed3el	4342.820000	↗ ↘ ↙
+4348.340000	6.500000	seqrecalluninstructed3el	4350.840000	↑ ←
+4356.360000	6.520000	seqrecalluninstructed3el	4358.880000	↓ ← ↑
+4364.400000	6.500000	seqrecalluninstructed3el	4366.900000	Do Nothing
+4372.420000	6.500000	seqrecalluninstructed3el	4374.920000	↖ ↗ ↖
+4380.440000	6.520000	seqrecalluninstructed3el	4382.960000	↑ →
+4388.480000	6.520000	seqrecalluninstructed3el	4390.980000	← ↑
+4396.500000	6.520000	seqrecalluninstructed3el	4399.020000	↑ → ↓
+4404.560000	6.520000	seqrecalluninstructed3el	4407.060000	↗ ↖ ↗
+4412.580000	6.520000	seqrecalluninstructed3el	4415.080000	↘ ↗ ↘
+4420.600000	6.520000	seqrecalluninstructed3el	4423.120000	← ↑ ←
+4428.640000	6.520000	seqrecalluninstructed3el	4431.160000	↘ ↗ ↖
+4436.680000	6.540000	seqrecalluninstructed3el	4439.200000	→ ↓
+4444.740000	6.520000	seqrecalluninstructed3el	4447.260000	↗ ↖
+4452.780000	6.520000	seqrecalluninstructed3el	4455.300000	↘ ↙ ↘
+4460.840000	6.520000	seqrecalluninstructed3el	4463.340000	↙ ↘ ↙
+4472.760000	15.940000	seqrecalluninstructed3el	4484.700000	↗ ↖ ↗
+4490.220000	6.520000	seqrecalluninstructed3el	4492.740000	↘ ↙ ↘
+4498.280000	6.540000	seqrecalluninstructed3el	4500.800000	↘ ↙ ↖
+4506.320000	6.520000	seqrecalluninstructed3el	4508.840000	↑ ← ↑
+4514.380000	6.520000	seqrecalluninstructed3el	4516.900000	↖ ↗ ↘
+4522.420000	6.520000	seqrecalluninstructed3el	4524.940000	↓ ←
+4530.480000	6.500000	seqrecalluninstructed3el	4532.980000	→ ↑ ←
+4538.500000	6.500000	seqrecalluninstructed3el	4541.000000	↘ ↙
+4546.500000	6.520000	seqrecalluninstructed3el	4549.000000	↙ ↘
+4554.520000	6.520000	seqrecalluninstructed3el	4557.040000	↑ ←
+4562.560000	6.500000	seqrecalluninstructed3el	4565.040000	↓ → ↓
+4570.600000	6.540000	seqrecalluninstructed3el	4573.120000	→ ↑
+4578.660000	6.540000	seqrecalluninstructed3el	4581.180000	↖ ↙ ↖
+4586.720000	6.540000	seqrecalluninstructed3el	4589.240000	↙ ↘ ↙
+4594.780000	6.540000	seqrecalluninstructed3el	4597.300000	↓ ← ↓
+4602.840000	6.540000	seqrecalluninstructed3el	4605.360000	↖ ↗ ↖
+4610.900000	6.540000	seqrecalluninstructed3el	4613.420000	↓ ← ↑
+4618.960000	6.540000	seqrecalluninstructed3el	4621.480000	↓ → ↑
+4627.020000	6.540000	seqrecalluninstructed3el	4629.540000	↘ ↗
+4635.100000	6.520000	seqrecalluninstructed3el	4637.620000	↘ ↗ ↖
+4643.160000	6.500000	seqrecalluninstructed3el	4645.660000	↗ ↖ ↙
+4651.200000	6.540000	seqrecalluninstructed3el	4653.720000	↗ ↘ ↗
+4659.260000	6.520000	seqrecalluninstructed3el	4661.760000	↗ ↘ ↙
+4667.300000	6.540000	seqrecalluninstructed3el	4669.820000	↑ ← ↓
+4675.380000	6.520000	seqrecalluninstructed3el	4677.880000	← ↑ ←
+4683.420000	6.540000	seqrecalluninstructed3el	4685.940000	← ↓
+4691.500000	6.540000	seqrecalluninstructed3el	4694.020000	↑ →
+4699.560000	6.540000	seqrecalluninstructed3el	4702.080000	↖ ↗
+4707.620000	6.540000	seqrecalluninstructed3el	4710.140000	→ ↓ ←
+4715.700000	6.520000	seqrecalluninstructed3el	4718.220000	↘ ↗ ↘
+4723.760000	6.540000	seqrecalluninstructed3el	4726.280000	← ↑ →
+4731.820000	6.540000	seqrecalluninstructed3el	4734.340000	↙ ↘ ↗
+4739.900000	6.520000	seqrecalluninstructed3el	4742.420000	↑ → ↑
+4747.960000	6.540000	seqrecalluninstructed3el	4750.480000	↗ ↘
+4756.020000	6.540000	seqrecalluninstructed3el	4758.540000	↖ ↙ ↘
+4764.080000	6.520000	seqrecalluninstructed3el	4766.580000	Do Nothing
+4772.120000	6.540000	seqrecalluninstructed3el	4774.640000	↗ ↖
+4780.200000	6.540000	seqrecalluninstructed3el	4782.720000	↙ ↖ ↙
+4788.260000	6.500000	seqrecalluninstructed3el	4790.740000	← ↓ →
+4796.280000	6.540000	seqrecalluninstructed3el	4798.800000	↖ ↙
+4804.340000	6.520000	seqrecalluninstructed3el	4806.840000	→ ↓ →
+4812.400000	6.520000	seqrecalluninstructed3el	4814.920000	↙ ↖ ↗
+4820.440000	6.540000	seqrecalluninstructed3el	4822.960000	↑ → ↓
+4828.500000	6.520000	seqrecalluninstructed3el	4831.020000	→ ↓
+4836.540000	6.540000	seqrecalluninstructed3el	4839.060000	← ↑
+4844.600000	6.540000	seqrecalluninstructed3el	4847.120000	↙ ↖
+4852.680000	6.540000	seqrecalluninstructed3el	4855.200000	→ ↑ →
+4860.720000	6.540000	seqrecalluninstructed3el	4863.240000	← ↓ ←
+4868.800000	6.540000	seqrecalluninstructed3el	4871.320000	↓ →
+4878.820000	16.360000	seqrecalluninstructed3el	4891.160000	↓ ← ↓
+4896.700000	6.540000	seqrecalluninstructed3el	4899.220000	↑ ← ↓
+4904.760000	6.520000	seqrecalluninstructed3el	4907.280000	← ↓ →
+4912.820000	6.540000	seqrecalluninstructed3el	4915.340000	↗ ↖ ↙
+4920.860000	6.520000	seqrecalluninstructed3el	4923.380000	↑ → ↓
+4928.920000	6.540000	seqrecalluninstructed3el	4931.440000	↗ ↘
+4936.960000	6.520000	seqrecalluninstructed3el	4939.480000	↘ ↗ ↖
+4945.020000	6.540000	seqrecalluninstructed3el	4947.540000	↘ ↗
+4953.060000	6.540000	seqrecalluninstructed3el	4955.580000	↑ → ↑
+4961.140000	6.520000	seqrecalluninstructed3el	4963.640000	→ ↓ ←
+4969.180000	6.540000	seqrecalluninstructed3el	4971.700000	→ ↑
+4977.240000	6.540000	seqrecalluninstructed3el	4979.760000	→ ↑ ←
+4985.300000	6.520000	seqrecalluninstructed3el	4987.820000	↙ ↖
+4993.360000	6.500000	seqrecalluninstructed3el	4995.860000	→ ↓ →
+5001.380000	6.520000	seqrecalluninstructed3el	5003.880000	↖ ↙
+5009.420000	6.520000	seqrecalluninstructed3el	5011.920000	↙ ↘
+5017.460000	6.520000	seqrecalluninstructed3el	5019.980000	↑ ←
+5025.520000	6.520000	seqrecalluninstructed3el	5028.040000	↓ → ↑
+5033.560000	6.520000	seqrecalluninstructed3el	5036.060000	↙ ↘ ↙
+5041.600000	6.520000	seqrecalluninstructed3el	5044.120000	← ↑
+5049.660000	6.540000	seqrecalluninstructed3el	5052.180000	↖ ↗ ↖
+5057.720000	6.520000	seqrecalluninstructed3el	5060.240000	← ↓
+5065.760000	6.540000	seqrecalluninstructed3el	5068.280000	↘ ↙ ↘
+5073.820000	6.540000	seqrecalluninstructed3el	5076.340000	↑ ← ↑
+5081.880000	6.540000	seqrecalluninstructed3el	5084.400000	↓ ←
+5089.940000	6.540000	seqrecalluninstructed3el	5092.480000	↗ ↘ ↙
+5098.000000	6.540000	seqrecalluninstructed3el	5100.520000	← ↓ ←
+5106.060000	6.540000	seqrecalluninstructed3el	5108.580000	↘ ↙
+5114.100000	6.520000	seqrecalluninstructed3el	5116.620000	↗ ↘ ↗
+5122.160000	6.520000	seqrecalluninstructed3el	5124.680000	↘ ↗ ↘
+5130.200000	6.520000	seqrecalluninstructed3el	5132.720000	← ↑ ←
+5138.240000	6.520000	seqrecalluninstructed3el	5140.740000	↓ →
+5146.280000	6.500000	seqrecalluninstructed3el	5148.780000	← ↑ →
+5154.320000	6.520000	seqrecalluninstructed3el	5156.840000	→ ↑ →
+5162.360000	6.520000	seqrecalluninstructed3el	5164.880000	↖ ↗ ↘
+5170.420000	6.540000	seqrecalluninstructed3el	5172.940000	↓ ← ↑
+5178.480000	6.520000	seqrecalluninstructed3el	5181.000000	↖ ↙ ↘
+5186.520000	6.520000	seqrecalluninstructed3el	5189.020000	Do Nothing
+5194.560000	6.520000	seqrecalluninstructed3el	5197.060000	↗ ↖
+5202.600000	6.540000	seqrecalluninstructed3el	5205.120000	↙ ↖ ↙
+5210.660000	6.520000	seqrecalluninstructed3el	5213.180000	↘ ↙ ↖
+5218.700000	6.520000	seqrecalluninstructed3el	5221.200000	↖ ↗
+5226.740000	6.520000	seqrecalluninstructed3el	5229.260000	↖ ↙ ↖
+5234.780000	6.520000	seqrecalluninstructed3el	5237.300000	↙ ↘ ↗
+5242.840000	6.500000	seqrecalluninstructed3el	5245.340000	↑ →
+5250.880000	6.500000	seqrecalluninstructed3el	5253.380000	↗ ↖ ↗
+5258.900000	6.520000	seqrecalluninstructed3el	5261.420000	↙ ↖ ↗
+5266.960000	6.520000	seqrecalluninstructed3el	5269.480000	↓ → ↓
+5275.000000	6.500000	seqrecalluninstructed3el	5277.500000	→ ↓
+5285.760000	16.220000	seqrecalluninstructed3el	5297.960000	↘ ↙
+5303.520000	6.540000	seqrecalluninstructed3el	5306.040000	↓ → ↓
+5311.580000	6.520000	seqrecalluninstructed3el	5314.100000	↘ ↙ ↘
+5319.620000	6.540000	seqrecalluninstructed3el	5322.140000	↙ ↖ ↙
+5327.660000	6.540000	seqrecalluninstructed3el	5330.180000	→ ↓ ←
+5335.740000	6.520000	seqrecalluninstructed3el	5338.260000	← ↑
+5343.780000	6.540000	seqrecalluninstructed3el	5346.300000	↓ → ↑
+5351.840000	6.520000	seqrecalluninstructed3el	5354.360000	→ ↓
+5359.900000	6.500000	seqrecalluninstructed3el	5362.380000	↘ ↗ ↖
+5367.920000	6.520000	seqrecalluninstructed3el	5370.420000	↗ ↖ ↗
+5375.960000	6.520000	seqrecalluninstructed3el	5378.480000	↖ ↗ ↖
+5384.000000	6.540000	seqrecalluninstructed3el	5386.520000	→ ↑
+5392.040000	6.520000	seqrecalluninstructed3el	5394.560000	← ↓ →
+5400.100000	6.500000	seqrecalluninstructed3el	5402.580000	→ ↑ →
+5408.120000	6.520000	seqrecalluninstructed3el	5410.640000	↑ →
+5416.140000	6.540000	seqrecalluninstructed3el	5418.660000	↓ →
+5424.200000	6.520000	seqrecalluninstructed3el	5426.720000	↙ ↘ ↗
+5432.240000	6.520000	seqrecalluninstructed3el	5434.760000	↗ ↘ ↙
+5440.280000	6.520000	seqrecalluninstructed3el	5442.800000	↑ ← ↓
+5448.320000	6.520000	seqrecalluninstructed3el	5450.840000	↙ ↘
+5456.360000	6.520000	seqrecalluninstructed3el	5458.880000	← ↑ →
+5464.420000	6.520000	seqrecalluninstructed3el	5466.920000	↓ ← ↓
+5472.440000	6.520000	seqrecalluninstructed3el	5474.960000	↙ ↘ ↙
+5480.480000	6.500000	seqrecalluninstructed3el	5482.960000	↖ ↙ ↘
+5488.500000	6.520000	seqrecalluninstructed3el	5491.020000	↖ ↙
+5496.540000	6.520000	seqrecalluninstructed3el	5499.060000	↗ ↖ ↙
+5504.580000	6.520000	seqrecalluninstructed3el	5507.100000	↗ ↖
+5512.640000	6.520000	seqrecalluninstructed3el	5515.160000	← ↑ ←
+5520.660000	6.540000	seqrecalluninstructed3el	5523.180000	→ ↓ →
+5528.740000	6.540000	seqrecalluninstructed3el	5531.260000	↘ ↗ ↘
+5536.800000	6.520000	seqrecalluninstructed3el	5539.320000	↑ → ↓
+5544.840000	6.520000	seqrecalluninstructed3el	5547.340000	↙ ↖ ↗
+5552.880000	6.520000	seqrecalluninstructed3el	5555.400000	↖ ↙ ↖
+5560.940000	6.520000	seqrecalluninstructed3el	5563.460000	↘ ↙ ↖
+5568.960000	6.540000	seqrecalluninstructed3el	5571.480000	↖ ↗ ↘
+5577.040000	6.520000	seqrecalluninstructed3el	5579.560000	↗ ↘ ↗
+5585.060000	6.500000	seqrecalluninstructed3el	5587.560000	↑ ← ↑
+5593.100000	6.540000	seqrecalluninstructed3el	5595.620000	← ↓
+5601.160000	6.500000	seqrecalluninstructed3el	5603.660000	← ↓ ←
+5609.200000	6.500000	seqrecalluninstructed3el	5611.680000	↙ ↖
+5617.240000	6.500000	seqrecalluninstructed3el	5619.740000	↖ ↗
+5625.260000	6.520000	seqrecalluninstructed3el	5627.780000	↑ → ↑
+5633.320000	6.520000	seqrecalluninstructed3el	5635.840000	→ ↑ ←
+5641.360000	6.500000	seqrecalluninstructed3el	5643.860000	↘ ↗
+5649.400000	6.520000	seqrecalluninstructed3el	5651.920000	↓ ← ↑
+5657.440000	6.520000	seqrecalluninstructed3el	5659.960000	↗ ↘
+5665.500000	6.520000	seqrecalluninstructed3el	5668.020000	↓ ←
+5673.540000	6.520000	seqrecalluninstructed3el	5676.060000	↑ ←
+5681.580000	6.520000	seqrecalluninstructed3el	5684.100000	Do Nothing
+5691.320000	16.200000	seqrecalluninstructed3el	5703.520000	→ ↓ ←
+5709.040000	6.520000	seqrecalluninstructed3el	5711.560000	↙ ↘ ↗
+5717.100000	6.520000	seqrecalluninstructed3el	5719.620000	↘ ↗ ↘
+5725.140000	6.520000	seqrecalluninstructed3el	5727.660000	↓ → ↑
+5733.200000	6.520000	seqrecalluninstructed3el	5735.720000	↘ ↙ ↘
+5741.260000	6.520000	seqrecalluninstructed3el	5743.780000	↗ ↘
+5749.300000	6.520000	seqrecalluninstructed3el	5751.820000	↑ ← ↑
+5757.360000	6.520000	seqrecalluninstructed3el	5759.880000	← ↓ ←
+5765.400000	6.520000	seqrecalluninstructed3el	5767.920000	↑ ← ↓
+5773.460000	6.540000	seqrecalluninstructed3el	5775.980000	↓ → ↓
+5781.520000	6.520000	seqrecalluninstructed3el	5784.040000	↑ → ↑
+5789.580000	6.520000	seqrecalluninstructed3el	5792.080000	↗ ↖
+5797.620000	6.520000	seqrecalluninstructed3el	5800.140000	↑ → ↓
+5805.680000	6.500000	seqrecalluninstructed3el	5808.180000	← ↑
+5813.700000	6.520000	seqrecalluninstructed3el	5816.220000	↖ ↙
+5821.740000	6.500000	seqrecalluninstructed3el	5824.240000	↓ ← ↑
+5829.780000	6.500000	seqrecalluninstructed3el	5832.260000	↑ →
+5837.800000	6.500000	seqrecalluninstructed3el	5840.280000	→ ↓
+5845.800000	6.520000	seqrecalluninstructed3el	5848.320000	↑ ←
+5853.820000	6.520000	seqrecalluninstructed3el	5856.340000	↖ ↙ ↖
+5861.860000	6.540000	seqrecalluninstructed3el	5864.380000	← ↑ →
+5869.900000	6.520000	seqrecalluninstructed3el	5872.400000	↗ ↘ ↙
+5877.940000	6.520000	seqrecalluninstructed3el	5880.460000	← ↓ →
+5885.980000	6.520000	seqrecalluninstructed3el	5888.500000	→ ↓ →
+5894.000000	6.520000	seqrecalluninstructed3el	5896.520000	↖ ↙ ↘
+5902.040000	6.520000	seqrecalluninstructed3el	5904.560000	↙ ↖
+5910.100000	6.520000	seqrecalluninstructed3el	5912.620000	↓ ←
+5918.120000	6.500000	seqrecalluninstructed3el	5920.620000	↙ ↖ ↙
+5926.140000	6.520000	seqrecalluninstructed3el	5928.660000	↖ ↗ ↖
+5934.200000	6.520000	seqrecalluninstructed3el	5936.720000	↗ ↖ ↙
+5942.220000	6.520000	seqrecalluninstructed3el	5944.740000	← ↓
+5950.260000	6.520000	seqrecalluninstructed3el	5952.780000	↙ ↘
+5958.300000	6.500000	seqrecalluninstructed3el	5960.780000	→ ↑ →
+5966.300000	6.520000	seqrecalluninstructed3el	5968.820000	↘ ↙ ↖
+5974.340000	6.520000	seqrecalluninstructed3el	5976.860000	↗ ↘ ↗
+5982.380000	6.520000	seqrecalluninstructed3el	5984.900000	→ ↑ ←
+5990.420000	6.520000	seqrecalluninstructed3el	5992.940000	↓ ← ↓
+5998.460000	6.520000	seqrecalluninstructed3el	6000.980000	↓ →
+6006.500000	6.520000	seqrecalluninstructed3el	6009.020000	Do Nothing
+6014.540000	6.500000	seqrecalluninstructed3el	6017.040000	↙ ↘ ↙
+6022.580000	6.500000	seqrecalluninstructed3el	6025.060000	← ↑ ←
+6030.600000	6.520000	seqrecalluninstructed3el	6033.120000	↘ ↗
+6038.640000	6.520000	seqrecalluninstructed3el	6041.160000	↖ ↗ ↘
+6046.700000	6.520000	seqrecalluninstructed3el	6049.220000	↖ ↗
+6054.740000	6.520000	seqrecalluninstructed3el	6057.260000	↗ ↖ ↗
+6062.800000	6.520000	seqrecalluninstructed3el	6065.320000	→ ↑
+6070.820000	6.540000	seqrecalluninstructed3el	6073.340000	↘ ↙
+6078.900000	6.520000	seqrecalluninstructed3el	6081.420000	↙ ↖ ↗
+6086.940000	6.500000	seqrecalluninstructed3el	6089.420000	↘ ↗ ↖
+6097.080000	16.720000	seqrecalluninstructed3el	6109.800000	↘ ↗
+6115.320000	6.540000	seqrecalluninstructed3el	6117.840000	↓ ← ↓
+6123.400000	6.520000	seqrecalluninstructed3el	6125.920000	↗ ↖ ↗
+6131.440000	6.520000	seqrecalluninstructed3el	6133.960000	↑ ←
+6139.500000	6.520000	seqrecalluninstructed3el	6142.020000	↘ ↙ ↖
+6147.540000	6.520000	seqrecalluninstructed3el	6150.040000	Do Nothing
+6155.600000	6.500000	seqrecalluninstructed3el	6158.080000	↙ ↘ ↗
+6163.620000	6.520000	seqrecalluninstructed3el	6166.140000	↘ ↙ ↘
+6171.680000	6.500000	seqrecalluninstructed3el	6174.160000	↗ ↖
+6179.720000	6.520000	seqrecalluninstructed3el	6182.240000	← ↑ →
+6187.740000	6.520000	seqrecalluninstructed3el	6190.260000	← ↓ →
+6195.780000	6.520000	seqrecalluninstructed3el	6198.300000	→ ↑ ←
+6203.820000	6.520000	seqrecalluninstructed3el	6206.340000	↑ ← ↓
+6211.880000	6.500000	seqrecalluninstructed3el	6214.360000	→ ↓ ←
+6219.920000	6.520000	seqrecalluninstructed3el	6222.420000	↓ →
+6227.960000	6.500000	seqrecalluninstructed3el	6230.440000	↖ ↗ ↘
+6236.000000	6.520000	seqrecalluninstructed3el	6238.520000	↙ ↘
+6244.040000	6.500000	seqrecalluninstructed3el	6246.540000	↙ ↖ ↙
+6252.080000	6.520000	seqrecalluninstructed3el	6254.600000	← ↑
+6260.120000	6.520000	seqrecalluninstructed3el	6262.640000	↓ ←
+6268.160000	6.520000	seqrecalluninstructed3el	6270.680000	↑ → ↑
+6276.200000	6.520000	seqrecalluninstructed3el	6278.720000	→ ↓ →
+6284.240000	6.500000	seqrecalluninstructed3el	6286.740000	↗ ↘ ↙
+6292.280000	6.500000	seqrecalluninstructed3el	6294.760000	↘ ↗ ↖
+6300.320000	6.520000	seqrecalluninstructed3el	6302.840000	↖ ↙ ↘
+6308.360000	6.500000	seqrecalluninstructed3el	6310.840000	↘ ↙
+6316.380000	6.520000	seqrecalluninstructed3el	6318.900000	↙ ↖ ↗
+6324.420000	6.520000	seqrecalluninstructed3el	6326.940000	← ↓ ←
+6332.460000	6.540000	seqrecalluninstructed3el	6334.980000	↑ →
+6340.520000	6.520000	seqrecalluninstructed3el	6343.040000	↖ ↙
+6348.560000	6.540000	seqrecalluninstructed3el	6351.080000	← ↓
+6356.620000	6.520000	seqrecalluninstructed3el	6359.140000	↘ ↗ ↘
+6364.680000	6.540000	seqrecalluninstructed3el	6367.200000	↙ ↖
+6372.740000	6.540000	seqrecalluninstructed3el	6375.260000	↗ ↘
+6380.820000	6.500000	seqrecalluninstructed3el	6383.300000	→ ↓
+6388.840000	6.500000	seqrecalluninstructed3el	6391.340000	↗ ↘ ↗
+6396.880000	6.540000	seqrecalluninstructed3el	6399.400000	↖ ↗
+6404.940000	6.540000	seqrecalluninstructed3el	6407.460000	→ ↑ →
+6413.000000	6.520000	seqrecalluninstructed3el	6415.520000	↖ ↙ ↖
+6421.040000	6.500000	seqrecalluninstructed3el	6423.540000	↓ ← ↑
+6429.080000	6.520000	seqrecalluninstructed3el	6431.600000	← ↑ ←
+6437.120000	6.520000	seqrecalluninstructed3el	6439.640000	↑ ← ↑
+6445.180000	6.500000	seqrecalluninstructed3el	6447.660000	↓ → ↑
+6453.200000	6.520000	seqrecalluninstructed3el	6455.700000	↙ ↘ ↙
+6461.220000	6.540000	seqrecalluninstructed3el	6463.740000	↗ ↖ ↙
+6469.300000	6.500000	seqrecalluninstructed3el	6471.780000	↑ → ↓
+6477.320000	6.480000	seqrecalluninstructed3el	6479.800000	↓ → ↓
+6485.320000	6.520000	seqrecalluninstructed3el	6487.840000	↖ ↗ ↖
+6493.380000	6.540000	seqrecalluninstructed3el	6495.900000	→ ↑
+6503.840000	16.200000	seqrecalluninstructed3el	6516.040000	↘ ↗ ↖
+6521.560000	6.520000	seqrecalluninstructed3el	6524.080000	↘ ↗
+6529.620000	6.520000	seqrecalluninstructed3el	6532.140000	← ↓ ←
+6537.660000	6.500000	seqrecalluninstructed3el	6540.160000	← ↑
+6545.700000	6.540000	seqrecalluninstructed3el	6548.220000	↗ ↘
+6553.760000	6.540000	seqrecalluninstructed3el	6556.280000	→ ↑ →
+6561.840000	6.540000	seqrecalluninstructed3el	6564.360000	↑ →
+6569.900000	6.500000	seqrecalluninstructed3el	6572.400000	↙ ↘ ↗
+6577.940000	6.520000	seqrecalluninstructed3el	6580.460000	↘ ↙ ↘
+6586.000000	6.500000	seqrecalluninstructed3el	6588.480000	↙ ↖
+6594.040000	6.500000	seqrecalluninstructed3el	6596.540000	↗ ↖
+6602.060000	6.500000	seqrecalluninstructed3el	6604.580000	↓ →
+6610.080000	6.520000	seqrecalluninstructed3el	6612.600000	↙ ↖ ↗
+6618.140000	6.500000	seqrecalluninstructed3el	6620.620000	↗ ↖ ↗
+6626.160000	6.520000	seqrecalluninstructed3el	6628.680000	↑ → ↓
+6634.200000	6.520000	seqrecalluninstructed3el	6636.720000	↑ → ↑
+6642.240000	6.520000	seqrecalluninstructed3el	6644.760000	→ ↑ ←
+6650.280000	6.500000	seqrecalluninstructed3el	6652.780000	↙ ↘ ↙
+6658.320000	6.540000	seqrecalluninstructed3el	6660.840000	↖ ↙ ↘
+6666.380000	6.520000	seqrecalluninstructed3el	6668.900000	→ ↑
+6674.440000	6.500000	seqrecalluninstructed3el	6676.920000	→ ↓
+6682.460000	6.520000	seqrecalluninstructed3el	6684.960000	← ↓ →
+6690.500000	6.520000	seqrecalluninstructed3el	6693.000000	Do Nothing
+6698.540000	6.520000	seqrecalluninstructed3el	6701.060000	↙ ↘
+6706.580000	6.520000	seqrecalluninstructed3el	6709.100000	↗ ↖ ↙
+6714.620000	6.520000	seqrecalluninstructed3el	6717.140000	↗ ↘ ↗
+6722.640000	6.520000	seqrecalluninstructed3el	6725.160000	↖ ↗
+6730.680000	6.520000	seqrecalluninstructed3el	6733.180000	↓ → ↑
+6738.740000	6.520000	seqrecalluninstructed3el	6741.260000	↙ ↖ ↙
+6746.780000	6.520000	seqrecalluninstructed3el	6749.300000	↑ ← ↑
+6754.840000	6.520000	seqrecalluninstructed3el	6757.360000	↓ ← ↓
+6762.880000	6.520000	seqrecalluninstructed3el	6765.400000	← ↑ ←
+6770.920000	6.520000	seqrecalluninstructed3el	6773.440000	← ↑ →
+6778.960000	6.500000	seqrecalluninstructed3el	6781.440000	↑ ←
+6786.980000	6.520000	seqrecalluninstructed3el	6789.500000	↓ → ↓
+6795.040000	6.520000	seqrecalluninstructed3el	6797.560000	← ↓
+6803.080000	6.500000	seqrecalluninstructed3el	6805.580000	↖ ↙
+6811.120000	6.520000	seqrecalluninstructed3el	6813.640000	↖ ↗ ↘
+6819.160000	6.520000	seqrecalluninstructed3el	6821.680000	↓ ← ↑
+6827.220000	6.540000	seqrecalluninstructed3el	6829.740000	↘ ↙
+6835.280000	6.540000	seqrecalluninstructed3el	6837.800000	↘ ↗ ↘
+6843.360000	6.520000	seqrecalluninstructed3el	6845.860000	→ ↓ →
+6851.400000	6.540000	seqrecalluninstructed3el	6853.920000	↖ ↙ ↖
+6859.460000	6.520000	seqrecalluninstructed3el	6861.980000	↖ ↗ ↖
+6867.500000	6.520000	seqrecalluninstructed3el	6870.020000	↗ ↘ ↙
+6875.540000	6.540000	seqrecalluninstructed3el	6878.080000	↑ ← ↓
+6883.600000	6.500000	seqrecalluninstructed3el	6886.080000	↓ ←
+6891.640000	6.520000	seqrecalluninstructed3el	6894.160000	→ ↓ ←
+6899.680000	6.520000	seqrecalluninstructed3el	6902.200000	↘ ↙ ↖

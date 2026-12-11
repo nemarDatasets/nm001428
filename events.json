@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "Description": "Trial start (delay or go onset) relative to block recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial duration from delay/go start to go epoch end",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Experimental paradigm folder / task identifier"
+  },
+  "go_cue_sec": {
+    "Description": "Go-cue onset relative to block recording start",
+    "Units": "s"
+  },
+  "cue_or_sentence": {
+    "Description": "Text cue, sentence prompt, or target count from upstream trial metadata"
+  }
+}

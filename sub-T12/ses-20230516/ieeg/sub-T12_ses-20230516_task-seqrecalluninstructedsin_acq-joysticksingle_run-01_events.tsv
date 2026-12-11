@@ -1,0 +1,151 @@
+onset	duration	trial_type	go_cue_sec	cue_or_sentence
+0.000000	15.580000	seqrecalluninstructedsin	13.060000	↓
+15.580000	5.020000	seqrecalluninstructedsin	18.100000	↑
+20.600000	5.040000	seqrecalluninstructedsin	23.120000	←
+25.640000	5.020000	seqrecalluninstructedsin	28.160000	↑
+30.660000	5.040000	seqrecalluninstructedsin	33.180000	↓
+35.700000	5.020000	seqrecalluninstructedsin	38.200000	←
+40.720000	5.040000	seqrecalluninstructedsin	43.240000	→
+45.760000	5.040000	seqrecalluninstructedsin	48.280000	→
+50.800000	5.020000	seqrecalluninstructedsin	53.300000	Do Nothing
+55.820000	5.020000	seqrecalluninstructedsin	58.320000	←
+60.840000	5.020000	seqrecalluninstructedsin	63.360000	→
+65.860000	5.040000	seqrecalluninstructedsin	68.380000	←
+70.900000	5.020000	seqrecalluninstructedsin	73.400000	←
+75.920000	5.040000	seqrecalluninstructedsin	78.440000	→
+80.960000	5.020000	seqrecalluninstructedsin	83.480000	↑
+85.980000	5.020000	seqrecalluninstructedsin	88.500000	→
+91.000000	5.020000	seqrecalluninstructedsin	93.500000	←
+96.020000	5.040000	seqrecalluninstructedsin	98.540000	↓
+101.060000	5.020000	seqrecalluninstructedsin	103.560000	←
+106.080000	5.020000	seqrecalluninstructedsin	108.580000	Do Nothing
+111.100000	5.020000	seqrecalluninstructedsin	113.600000	←
+116.120000	5.040000	seqrecalluninstructedsin	118.640000	↑
+121.160000	5.020000	seqrecalluninstructedsin	123.680000	Do Nothing
+126.180000	5.020000	seqrecalluninstructedsin	128.700000	→
+131.200000	5.020000	seqrecalluninstructedsin	133.720000	Do Nothing
+136.220000	5.040000	seqrecalluninstructedsin	138.740000	Do Nothing
+141.260000	5.040000	seqrecalluninstructedsin	143.780000	↓
+146.300000	5.020000	seqrecalluninstructedsin	148.800000	Do Nothing
+151.320000	5.040000	seqrecalluninstructedsin	153.840000	↓
+156.360000	5.020000	seqrecalluninstructedsin	158.860000	←
+161.380000	5.020000	seqrecalluninstructedsin	163.900000	Do Nothing
+166.400000	5.020000	seqrecalluninstructedsin	168.920000	↑
+171.420000	5.040000	seqrecalluninstructedsin	173.940000	→
+176.460000	5.040000	seqrecalluninstructedsin	178.980000	→
+181.500000	5.000000	seqrecalluninstructedsin	184.000000	↓
+186.500000	5.000000	seqrecalluninstructedsin	189.000000	↑
+191.500000	5.020000	seqrecalluninstructedsin	194.020000	→
+196.520000	5.020000	seqrecalluninstructedsin	199.040000	↓
+201.540000	5.020000	seqrecalluninstructedsin	204.060000	↓
+206.560000	5.040000	seqrecalluninstructedsin	209.080000	Do Nothing
+211.600000	5.000000	seqrecalluninstructedsin	214.100000	↓
+216.600000	5.020000	seqrecalluninstructedsin	219.100000	↓
+221.620000	5.000000	seqrecalluninstructedsin	224.120000	↑
+226.620000	5.040000	seqrecalluninstructedsin	229.140000	←
+231.660000	5.040000	seqrecalluninstructedsin	234.180000	↑
+236.700000	5.000000	seqrecalluninstructedsin	239.200000	Do Nothing
+241.700000	5.000000	seqrecalluninstructedsin	244.200000	↑
+246.700000	5.040000	seqrecalluninstructedsin	249.220000	→
+251.740000	5.000000	seqrecalluninstructedsin	254.240000	Do Nothing
+256.740000	8.680000	seqrecalluninstructedsin	259.260000	↑
+265.420000	15.540000	seqrecalluninstructedsin	278.440000	→
+280.960000	5.020000	seqrecalluninstructedsin	283.480000	↓
+285.980000	5.020000	seqrecalluninstructedsin	288.500000	←
+291.000000	5.020000	seqrecalluninstructedsin	293.500000	↑
+296.020000	5.040000	seqrecalluninstructedsin	298.540000	←
+301.060000	5.020000	seqrecalluninstructedsin	303.580000	Do Nothing
+306.080000	5.040000	seqrecalluninstructedsin	308.600000	Do Nothing
+311.120000	5.020000	seqrecalluninstructedsin	313.620000	→
+316.140000	5.020000	seqrecalluninstructedsin	318.640000	Do Nothing
+321.160000	5.020000	seqrecalluninstructedsin	323.680000	←
+326.180000	5.000000	seqrecalluninstructedsin	328.680000	↓
+331.180000	5.020000	seqrecalluninstructedsin	333.700000	↑
+336.200000	5.020000	seqrecalluninstructedsin	338.700000	←
+341.220000	5.020000	seqrecalluninstructedsin	343.740000	→
+346.240000	5.020000	seqrecalluninstructedsin	348.740000	Do Nothing
+351.260000	5.020000	seqrecalluninstructedsin	353.760000	→
+356.280000	5.020000	seqrecalluninstructedsin	358.780000	↑
+361.300000	5.020000	seqrecalluninstructedsin	363.800000	←
+366.320000	5.020000	seqrecalluninstructedsin	368.840000	Do Nothing
+371.340000	5.020000	seqrecalluninstructedsin	373.860000	Do Nothing
+376.360000	5.020000	seqrecalluninstructedsin	378.880000	↑
+381.380000	5.020000	seqrecalluninstructedsin	383.880000	↑
+386.400000	5.040000	seqrecalluninstructedsin	388.920000	→
+391.440000	5.040000	seqrecalluninstructedsin	393.960000	↓
+396.480000	5.020000	seqrecalluninstructedsin	398.980000	↑
+401.500000	5.020000	seqrecalluninstructedsin	404.020000	↑
+406.520000	5.040000	seqrecalluninstructedsin	409.040000	↓
+411.560000	5.020000	seqrecalluninstructedsin	414.080000	←
+416.580000	5.000000	seqrecalluninstructedsin	419.080000	↑
+421.580000	5.040000	seqrecalluninstructedsin	424.100000	↓
+426.620000	5.040000	seqrecalluninstructedsin	429.140000	↓
+431.660000	5.020000	seqrecalluninstructedsin	434.160000	Do Nothing
+436.680000	5.000000	seqrecalluninstructedsin	439.180000	→
+441.680000	5.020000	seqrecalluninstructedsin	444.180000	Do Nothing
+446.700000	5.040000	seqrecalluninstructedsin	449.220000	↓
+451.740000	5.020000	seqrecalluninstructedsin	454.240000	Do Nothing
+456.760000	5.020000	seqrecalluninstructedsin	459.280000	←
+461.780000	5.000000	seqrecalluninstructedsin	464.280000	←
+466.780000	5.040000	seqrecalluninstructedsin	469.300000	→
+471.820000	5.040000	seqrecalluninstructedsin	474.340000	↑
+476.860000	5.020000	seqrecalluninstructedsin	479.380000	→
+481.880000	5.000000	seqrecalluninstructedsin	484.380000	→
+486.880000	5.040000	seqrecalluninstructedsin	489.400000	←
+491.920000	5.000000	seqrecalluninstructedsin	494.420000	↓
+496.920000	5.020000	seqrecalluninstructedsin	499.440000	↓
+501.940000	5.040000	seqrecalluninstructedsin	504.460000	Do Nothing
+506.980000	5.000000	seqrecalluninstructedsin	509.480000	↑
+511.980000	5.040000	seqrecalluninstructedsin	514.500000	→
+517.020000	5.020000	seqrecalluninstructedsin	519.520000	↓
+522.040000	8.820000	seqrecalluninstructedsin	524.560000	←
+530.860000	15.320000	seqrecalluninstructedsin	543.660000	↓
+546.180000	5.020000	seqrecalluninstructedsin	548.700000	Do Nothing
+551.200000	5.000000	seqrecalluninstructedsin	553.700000	Do Nothing
+556.200000	5.040000	seqrecalluninstructedsin	558.720000	↑
+561.240000	5.000000	seqrecalluninstructedsin	563.740000	↑
+566.240000	5.020000	seqrecalluninstructedsin	568.740000	↑
+571.260000	5.020000	seqrecalluninstructedsin	573.760000	←
+576.280000	5.020000	seqrecalluninstructedsin	578.800000	↓
+581.300000	5.020000	seqrecalluninstructedsin	583.820000	Do Nothing
+586.320000	5.020000	seqrecalluninstructedsin	588.840000	Do Nothing
+591.340000	5.020000	seqrecalluninstructedsin	593.860000	↓
+596.360000	5.020000	seqrecalluninstructedsin	598.860000	→
+601.380000	5.020000	seqrecalluninstructedsin	603.900000	↑
+606.400000	5.000000	seqrecalluninstructedsin	608.900000	←
+611.400000	5.040000	seqrecalluninstructedsin	613.920000	↑
+616.440000	5.000000	seqrecalluninstructedsin	618.940000	↓
+621.440000	5.020000	seqrecalluninstructedsin	623.960000	↑
+626.460000	5.020000	seqrecalluninstructedsin	628.980000	→
+631.480000	5.020000	seqrecalluninstructedsin	634.000000	→
+636.500000	5.020000	seqrecalluninstructedsin	639.020000	←
+641.520000	5.020000	seqrecalluninstructedsin	644.040000	Do Nothing
+646.540000	5.000000	seqrecalluninstructedsin	649.040000	→
+651.540000	5.040000	seqrecalluninstructedsin	654.060000	↓
+656.580000	5.020000	seqrecalluninstructedsin	659.100000	→
+661.600000	5.020000	seqrecalluninstructedsin	664.100000	↑
+666.620000	5.020000	seqrecalluninstructedsin	669.140000	Do Nothing
+671.640000	5.020000	seqrecalluninstructedsin	674.160000	→
+676.660000	5.000000	seqrecalluninstructedsin	679.160000	→
+681.660000	5.020000	seqrecalluninstructedsin	684.180000	Do Nothing
+686.680000	5.020000	seqrecalluninstructedsin	689.200000	↑
+691.700000	5.020000	seqrecalluninstructedsin	694.200000	Do Nothing
+696.720000	5.020000	seqrecalluninstructedsin	699.220000	↑
+701.740000	5.000000	seqrecalluninstructedsin	704.240000	↑
+706.740000	5.000000	seqrecalluninstructedsin	709.240000	←
+711.740000	5.020000	seqrecalluninstructedsin	714.240000	←
+716.760000	5.040000	seqrecalluninstructedsin	719.280000	→
+721.800000	5.000000	seqrecalluninstructedsin	724.300000	↓
+726.800000	5.020000	seqrecalluninstructedsin	729.300000	↓
+731.820000	5.020000	seqrecalluninstructedsin	734.320000	←
+736.840000	5.000000	seqrecalluninstructedsin	739.340000	↓
+741.840000	5.020000	seqrecalluninstructedsin	744.340000	←
+746.860000	5.020000	seqrecalluninstructedsin	749.360000	→
+751.880000	5.020000	seqrecalluninstructedsin	754.400000	↓
+756.900000	5.040000	seqrecalluninstructedsin	759.420000	Do Nothing
+761.940000	5.000000	seqrecalluninstructedsin	764.440000	←
+766.940000	5.000000	seqrecalluninstructedsin	769.440000	←
+771.940000	5.020000	seqrecalluninstructedsin	774.440000	←
+776.960000	5.000000	seqrecalluninstructedsin	779.460000	→
+781.960000	5.020000	seqrecalluninstructedsin	784.480000	↓
+786.980000	9.040000	seqrecalluninstructedsin	789.500000	Do Nothing
