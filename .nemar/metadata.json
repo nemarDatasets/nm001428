@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Inner speech in motor cortex and implications for speech neuroprostheses",
-  "description": "Processed derivative BIDS-iEEG conversion of intracortical Utah-array recordings from four BrainGate2 clinical trial participants with paralysis. The data contain binned spike-band power across 11 tasks involving inner speech, verbal behaviors, and sequence recall, totaling about 27.6 hours in 174 recordings. It supports research on inner speech representation in motor cortex and its implications for speech neuroprostheses.",
-  "methods_description": "Intracortical Utah array recordings (128 or 256 channels) were high-pass filtered at 250 Hz and binned into spike-band power at 10 ms or 20 ms bins. The upstream Dryad .mat files were converted to BrainVision iEEG format with electrode group labels and trial timing/cue events.",
+  "description": "A BIDS-iEEG derivative conversion of intracortical Utah-array recordings from four BrainGate2 clinical trial participants with speech impairment, collected while they performed inner speech and related verbal and sequence-recall tasks. The dataset contains binned spike-band power recorded across 11 tasks, 21 sessions, and 174 continuous recordings (about 27.6 hours), with array labels and trial timing/cue events. It supports research on the representation of inner speech in motor cortex and its implications for speech neuroprostheses.",
+  "methods_description": "Upstream Dryad data were 250 Hz high-pass filtered and binned into spike-band power (10 or 20 ms bins) and threshold crossings from 128- or 256-channel Utah arrays. Spike-band power was converted to BrainVision iEEG format with BIDS electrodes and events files and checked with NeuralReport QC.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -58,13 +58,18 @@
       "term": "inner speech"
     },
     {
-      "term": "motor cortex"
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "speech neuroprosthesis"
-    },
-    {
-      "term": "brain-computer interface"
     },
     {
       "term": "spike-band power"
@@ -112,7 +117,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "d7565df7d80c5fffd08cc77872d5766b8fd121a4583614e68f00919e8d52e3d5"
+  "source_hash": "6f14bfe160605a98100fe524cf18858e6cc5809bfeeb09263e180be6a59506bf"
 }
