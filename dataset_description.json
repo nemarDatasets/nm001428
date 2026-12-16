@@ -54,5 +54,6 @@
   "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
   "EthicsApprovals": [
     "Data from four participants, referred to as T12, T15, T16, and T17, are reported in this study, all of whom gave informed consent and were enrolled in the BrainGate2 Neural Interface System pilot clinical trial (ClinicalTrials.gov Identifier: NCT00912041, registered June 3, 2009). Approval for this pilot clinical trial was granted under an Investigational Device Exemption (IDE) by the US Food and Drug Administration (Investigational Device Exemption #G090003), as well as the Institutional Review Boards of Stanford University (protocol #52060), University of California Davis, Emory University (protocol #STUDY00003070), and VA Providence Healthcare System (IRB-2011-009)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001428"
 }
